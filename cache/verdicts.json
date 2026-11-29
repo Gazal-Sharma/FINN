@@ -586,5 +586,12 @@
   "why": "GST order in appeal received.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106873526": {
+  "category": "fund_raise",
+  "tier": "act",
+  "why": "Established Euro Medium Term Note Programme",
+  "rule": "ai",
+  "source": "ai"
  }
 }
