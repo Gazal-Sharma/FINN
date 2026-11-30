@@ -593,5 +593,19 @@
   "why": "Established Euro Medium Term Note Programme",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106874377": {
+  "category": "unclassified",
+  "tier": "hidden",
+  "why": "RTA corporate office address change.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106874488": {
+  "category": "management_change",
+  "tier": "know",
+  "why": "New Group Chief Resilience and Information Security Officer.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
