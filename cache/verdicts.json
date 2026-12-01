@@ -607,5 +607,19 @@
   "why": "New Group Chief Resilience and Information Security Officer.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106875785": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Routine partner award announcement.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106875319": {
+  "category": "results",
+  "tier": "know",
+  "why": "Monthly production volume update.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
