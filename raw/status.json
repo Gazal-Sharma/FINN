@@ -1,18 +1,18 @@
 {
  "prices": {
   "ok": true,
-  "at": "2026-11-30T18:57:12+05:30",
+  "at": "2026-12-01T05:53:36+05:30",
   "note": "20/20 symbols"
  },
  "filings": {
   "ok": true,
-  "at": "2026-11-30T18:57:35+05:30",
-  "note": "185 filings; sources {'nse': 19}"
+  "at": "2026-12-01T05:54:01+05:30",
+  "note": "180 filings; sources {'nse': 19}"
  },
  "docs": {
   "ok": true,
-  "at": "2026-11-30T18:57:38+05:30",
-  "note": "2/2 PDFs extracted (2 wanted)"
+  "at": "2026-12-01T05:54:03+05:30",
+  "note": "1/1 PDFs extracted (1 wanted)"
  },
  "screener": {
   "ok": true,
@@ -41,7 +41,7 @@
  },
  "users": {
   "ok": true,
-  "at": "2026-11-30T18:57:10+05:30",
+  "at": "2026-12-01T05:53:33+05:30",
   "note": "1 accounts; 1 added stocks: TCS"
  }
 }

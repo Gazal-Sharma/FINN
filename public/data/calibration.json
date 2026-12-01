@@ -44,17 +44,6 @@
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
   },
-  "newspaper": {
-   "label": "Newspaper ad copy",
-   "tier": "hidden",
-   "n": 154,
-   "big_rate": 0.045,
-   "lift": 0.91,
-   "median_z": 0.57,
-   "median_volx": 0.81,
-   "decision": "keep",
-   "why": ""
-  },
   "transcript": {
    "label": "Concall transcript out (feeds the promise ledger)",
    "tier": "know",
@@ -63,6 +52,17 @@
    "lift": 1.28,
    "median_z": 0.66,
    "median_volx": 0.78,
+   "decision": "keep",
+   "why": ""
+  },
+  "newspaper": {
+   "label": "Newspaper ad copy",
+   "tier": "hidden",
+   "n": 154,
+   "big_rate": 0.045,
+   "lift": 0.91,
+   "median_z": 0.57,
+   "median_volx": 0.81,
    "decision": "keep",
    "why": ""
   },
