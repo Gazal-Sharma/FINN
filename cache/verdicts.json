@@ -621,5 +621,33 @@
   "why": "Monthly production volume update.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106876751": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "CSR water resilience initiative update.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106876794": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Voluntary ESG rating receipt.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106876787": {
+  "category": "fund_raise",
+  "tier": "act",
+  "why": "Euro Medium Term Note Programme approval.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106877066": {
+  "category": "press_release",
+  "tier": "know",
+  "why": "General note from management.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

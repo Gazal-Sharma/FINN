@@ -6,7 +6,7 @@
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7257,
+  "n": 7256,
   "big_rate": 0.05,
   "median_z": 0.54
  },
@@ -47,11 +47,11 @@
   "newspaper": {
    "label": "Newspaper ad copy",
    "tier": "hidden",
-   "n": 154,
+   "n": 155,
    "big_rate": 0.045,
-   "lift": 0.92,
+   "lift": 0.91,
    "median_z": 0.57,
-   "median_volx": 0.81,
+   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
