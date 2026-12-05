@@ -882,3 +882,12 @@
 {"at": "2026-12-05T01:28:03.799203+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-05T01:28:03.814281+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-05T01:28:03.820949+05:30", "ticker": "TITAN", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.487289+05:30", "ticker": "SUNPHARMA", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.493247+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.493420+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.497209+05:30", "ticker": "BAJFINANCE", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.508636+05:30", "ticker": "DIXON", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.514507+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.514674+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.528882+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-05T17:22:32.529117+05:30", "ticker": "TITAN", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
