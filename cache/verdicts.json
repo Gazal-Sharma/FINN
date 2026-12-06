@@ -649,5 +649,12 @@
   "why": "General note from management.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106879647": {
+  "category": "investor_meetings",
+  "tier": "hidden",
+  "why": "Routine analyst or investor meet intimation.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
