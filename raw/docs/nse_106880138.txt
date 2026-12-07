@@ -1,0 +1,556 @@
+
+[[page 1]]
+ 
+ 
+Registered Office: 4th Floor, Bajaj Finserv House, Off Pune-Ahmednagar Road, Viman Nagar, Pune – 411014 
+Corporate Office Extn.: 3rd Floor, Panchshil Tech Park, Viman Nagar, Pune - 411 014 
+Tel: +91 20 7157 6403 | Fax: +91 20 7157 6364 
+Corporate ID No.: L65910MH1987PLC042961 | Email ID: investor.service@bajajﬁnserv.in 
+ 
+ 
+https://www.aboutbajajfinserv.com/finance-about-us 
+ 
+7 December 2026 
+ 
+Dear Sir/Madam,  
+ 
+Sub: Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulations, 2015 - Submission of investor/analyst Group Meet 
+presentation 
+With reference to our letter dated 25 November 2026 and pursuant to Regulation 30 of the 
+SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, read with                                      
+Schedule Ill thereto, please find enclosed herewith presentation to be made to 
+analysts/investors during today’s group meet to be held at Mumbai, Maharashtra.   
+ 
+The presentation will also be made available on the website of the Company Bajaj Finance 
+Investor Relations – Investor Presentation. 
+We request you to kindly take the same on record. 
+ 
+Thanking you, 
+For Bajaj Finance Limited 
+ 
+ 
+ 
+R. Vijay 
+Company Secretary 
+Email ID: investor.service@bajajfinserv.in  
+ 
+Encl.: As above 
+To 
+The Manager 
+Listing Department 
+BSE Limited 
+Phiroze Jeejeebhoy Towers, 
+Dalal Street, 
+Mumbai – 400 001 
+To 
+The Manager 
+Listing Department 
+National Stock Exchange of India Limited 
+Exchange Plaza, C-1. Block G, 
+Bandra - Kurla Complex, Bandra (East) 
+Mumbai - 400 051 
+SCRIP CODE: 500034 SCRIP CODE: BAJFINANCE – EQ 
+[[page 2]]
+Investor Day 2026
+Rajeev Jain
+Vice Chairman and MD
+07 December 2026
+[[page 3]]
+Good afternoon and welcome once again. 
+2
+[[page 4]]
+3
+I have 4 sections and intend to take 60 minutes. Let’s quickly
+start with rear view... 
+Section 1
+Rear view of 
+Investor Day 
+2025
+Section 2
+Updated 
+management 
+assessment for 
+FY27
+Section 3
+Growth Context: 
+India and BFL
+Section 4
+LRS Strategy 
+FY2031 
+[[page 5]]
+We have substantially progressed on our FINAI journey. The 
+house now has lights and we have started to see results..
+4
+
+[[page 6]]
+While AI changes every 3 months and it is a continuous 
+journey. We believe the house will be ready by FY29…
+5
+
+[[page 7]]
+Our tradition is, “कथनी-करनी एकसी” (do as we say, say as we do). So, I will 
+quickly cover update on last year’s strategies…
+6
+[[page 8]]
+Good progress on the 12 LRS 2026 strategies
+All numbers as of H1 FY27
+DESIGN THINKING
+ 09 DT teams created across businesses 
+consisting of 61 employees 
+ Tools, certifications, partners &  baselining 
+completed
+CUSTOMER CENTRICITY
+ 65-member team across 4 units
+ Web discovery framework established; 
+improving ID’ed discovery from 1.25% to 1.83%. 
+      28 NTB Loan PODs – Jun’27
+ 15K variable feature factory built
+DATA FOR AI
+ 101 MM Voice to Data conversion
+ 1.13 MM Text to Data conversion
+  1.2 MM new loan offers generated
+      ₹3,000 crore disbursals – Mar’27
+      50 MM documents data labelling & tagging - 
+Mar’27
+CONSUMER AI
+ 80-member unit across product, IT created 
+      Consumer AI platform prototype – Mar’27
+      3 businesses - CD, PL & GL - Apr 27 
+      Discovery across all products - Apr 27 
+ENTERPRISE AI
+ 341-member strong enterprise AI unit
+ 06-member dedicated unit for AI security & 
+governance
+ Custom model for B2B - Live
+     Custom model for B2C & SME - Jul’27
+AGENTIC AI
+ 65 agentic AI applications - Live
+ 79 use cases, 130 agents – Live
+     Cumulative 204 agents - Mar’27
+ 100% BRDs by AI with human-in-loop
+ 24 sales AI BOTs, 78% adoption - Live
+BFS INTELLIGENCE
+ 23-member research & startup investments 
+unit 
+ Research lab setup at IIT-B - Live
+     10-12 investments – Mar’27
+     Global research lab setup - WIP
+AI-BASED RISK AGILITY 
+ 34K variables for real-time risk analysis – Live 
+ 40% TAT reduction in model development
+ U/w co-pilot launched for all businesses
+ Risk analysis TAT reduction – 15 to  <7 days
+FRAUD RISK
+ 16-member fraud vulnerability team
+ Sustained >99% fraud prevention 
+     Fraud loss ratio <1 bps - Sep’27
+ Network graph for Personal Loan, Prof. Loan 
+and TW - Live 
+OPERATIONS & SERVICE
+      25% headcount redeployment from Ops to 
+Gold Loan – Mar’27
+  Branch walk-ins reduced 0.74% to 0.60%
+  96% DIY adoption
+     30 service MCPs on Claude & OpenAI – Mar’27 
+DMS
+ Pennant and Salesforce CRM onboarded 
+ Digital penetration scaled 60% to 72%
+ 20% free resolution by AI BOT and Digital 
+Platforms
+PEOPLE
+ FTE attrition at 15.1%
+ SMT attrition 4%
+     Dedicated team in Digital unit 1,800 – Mar’27
+     Dedicated team in AI unit 400 – Mar’27
+11
+ 12
+10
+9
+5
+1
+ 2
+ 3
+ 4
+6
+ 7
+ 8
+7
+
+[[page 9]]
+19-years financial snapshot - Consolidated
+@ All figures till FY17 are as per previous GAAP on standalone basis. All figures from FY18 onwards are as per Ind AS and on consolidated basis.
+* As per the RBI regulations, NNPA numbers up to FY15 are at 6 months overdue, FY16 are at 5 months overdue, FY17 are at 4 months overdue, FY18 to Nov’21 are at 3 months overdue and Dec’21 onwards are at 91 days past due. Hence NPA across periods 
+are not comparable.
+*
+^
+₹ in crore
+Financials snapshot @ FY08 FY09 FY10 FY11 FY12 FY13 FY14 FY15 FY16 FY17 FY18 FY19 FY20 FY21 FY22 FY23 FY24 FY25 FY26 CAGR (19Y)
+Loans booked (MM) 1.0 0.6 0.9 1.6 2.2 2.8 3.4 4.9 6.8 10.1 15.3 23.5 27.4 16.9 24.7 29.6 36.2 43.4 52.5 25%
+Cust. franchise (MM) 0.8 1.2 1.9 3.0 4.7 6.7 9.3 12.9 16.1 20.1 26.2 34.5 42.6 48.6 57.6 69.1 83.6 101.8 119.3 32%
+AUM (₹ ‘000 Cr) 2.5 2.5 4.0 7.6 13.1 17.5 24.1 32.4 44.2 60.2 82.4 115.9 147.2 152.9 197.5 247.4 330.6 416.7 510.0 34%
+Total income 501 596 898 1,381 2,146 3,085 4,050 5,399 7,310 9,959 12,684 18,410 26,235 26,519 30,755 40,310 54,128 68,847 81,989 33%
+Interest expenses 170 164 201 371 746 1,206 1,573 2,248 2,927 3,803 4,614 6,623 9,473 9,414 9,754 12,560 18,725 24,771 28,666 33%
+Net total income (NTI) 331 432 697 1,010 1,400 1,879 2,477 3,151 4,383 6,156 8,070 11,787 16,762 17,105 21,001 27,750 35,403 44,076 53,323 33%
+Operating expenses 193 220 320 460 670 850 1,151 1,428 1,898 2,564 3,270 4,197 5,662 5,308 7,587 10,142 12,325 14,926 17,776 29%
+Loan losses & prov 107 161 243 180 128 157 235 366 520 774 957 1,411 3,778 5,805 3,910 2,085 3,776 7,088 9,482 28%
+Profit before tax 30 51 134 370 602 872 1,091 1,357 1,965 2,818 3,843 6,179 7,322 5,992 9,504 15,528 19,310 22,080 25,817 46%
+Profit after tax 21 34 89 247 406 591 719 898 1,279 1,837 2,496 3,995 5,264 4,420 7,028 11,508 14,451 16,779 19,332 46%
+Ratios
+Opex to NTI 58.3% 50.9% 45.9% 45.5% 47.9% 45.2% 46.5% 45.3% 43.3% 41.7% 40.5% 35.6% 33.8% 31.0% 36.1% 36.5% 34.8% 33.9% 33.3%
+Loan loss to avg. AUF 3.51% 4.80% 6.56% 3.19% 1.31% 1.08% 1.18% 1.35% 1.41% 1.54% 1.40% 1.47% 2.98% 4.03% 2.31% 0.96% 1.33% 1.93% 2.09%
+Return on assets 0.7% 1.4% 2.8% 4.4% 4.2% 4.1% 3.6% 3.3% 3.5% 3.7% 3.7% 4.2% 4.1% 3.1% 4.2% 5.3% 5.1% 4.6% 4.3%
+Return on equity 2.0% 3.2% 8.0% 19.7% 24.0% 21.9% 19.5% 20.4% 20.9% 21.6% 20.1% 22.5% 20.2% 12.8% 17.4% 23.5% 22.1% 19.2% 18.1%
+Net NPA* 7% 5.50% 2.20% 0.80% 0.12% 0.19% 0.28% 0.45% 0.28% 0.44% 0.43% 0.63% 0.65% 0.75% 0.68% 0.34% 0.37% 0.44% 0.41%
+Provisioning coverage 30% 32% 55% 79% 89% 83% 76% 71% 77% 74% 70% 60% 60% 58% 58% 64% 57% 54% 60%
+CRAR (standalone) 40.7% 38.4% 25.9% 20.0% 17.5% 21.9% 19.1% 18.0% 19.5% 20.3% 24.7% 20.7% 25.0% 28.3% 27.2% 25.0% 22.5% 21.9% 21.6%
+Leverage ratio 2.6 2.5 3.8 5.9 6.4 5.3 6.2 6.8 6.3 6.6 5.4 6.3 5.1 4.7 4.9 5.1 4.9 4.7 4.8
+8
+[[page 10]]
+19-years financial snapshot - Consolidated
+@ All figures till FY17 are as per previous GAAP on standalone basis. All figures from FY18 onwards are as per Ind AS and on consolidated basis.
+* As per the RBI regulations, NNPA numbers up to FY15 are at 6 months overdue, FY16 are at 5 months overdue, FY17 are at 4 months overdue, FY18 to Nov’21 are at 3 months overdue and Dec’21 onwards are at 91 days past due. Hence NPA across periods 
+are not comparable.
+*
+^
+₹ in crore
+Financials snapshot @ FY08 FY09 FY10 FY11 FY12 FY13 FY14 FY15 FY16 FY17 FY18 FY19 FY20 FY21 FY22 FY23 FY24 FY25 FY26 CAGR (19Y)
+Loans booked (MM) 1.0 0.6 0.9 1.6 2.2 2.8 3.4 4.9 6.8 10.1 15.3 23.5 27.4 16.9 24.7 29.6 36.2 43.4 52.5 25%
+Cust. franchise (MM) 0.8 1.2 1.9 3.0 4.7 6.7 9.3 12.9 16.1 20.1 26.2 34.5 42.6 48.6 57.6 69.1 83.6 101.8 119.3 32%
+AUM (₹ ‘000 Cr) 2.5 2.5 4.0 7.6 13.1 17.5 24.1 32.4 44.2 60.2 82.4 115.9 147.2 152.9 197.5 247.4 330.6 416.7 510.0 34%
+Total income 501 596 898 1,381 2,146 3,085 4,050 5,399 7,310 9,959 12,684 18,410 26,235 26,519 30,755 40,310 54,128 68,847 81,989 33%
+Interest expenses 170 164 201 371 746 1,206 1,573 2,248 2,927 3,803 4,614 6,623 9,473 9,414 9,754 12,560 18,725 24,771 28,666 33%
+Net total income (NTI) 331 432 697 1,010 1,400 1,879 2,477 3,151 4,383 6,156 8,070 11,787 16,762 17,105 21,001 27,750 35,403 44,076 53,323 33%
+Operating expenses 193 220 320 460 670 850 1,151 1,428 1,898 2,564 3,270 4,197 5,662 5,308 7,587 10,142 12,325 14,926 17,776 29%
+Loan losses & prov 107 161 243 180 128 157 235 366 520 774 957 1,411 3,778 5,805 3,910 2,085 3,776 7,088 9,482 28%
+Profit before tax 30 51 134 370 602 872 1,091 1,357 1,965 2,818 3,843 6,179 7,322 5,992 9,504 15,528 19,310 22,080 25,817 46%
+Profit after tax 21 34 89 247 406 591 719 898 1,279 1,837 2,496 3,995 5,264 4,420 7,028 11,508 14,451 16,779 19,332 46%
+Ratios
+Opex to NTI 58.3% 50.9% 45.9% 45.5% 47.9% 45.2% 46.5% 45.3% 43.3% 41.7% 40.5% 35.6% 33.8% 31.0% 36.1% 36.5% 34.8% 33.9% 33.3%
+Loan loss to avg. AUF 3.51% 4.80% 6.56% 3.19% 1.31% 1.08% 1.18% 1.35% 1.41% 1.54% 1.40% 1.47% 2.98% 4.03% 2.31% 0.96% 1.33% 1.93% 2.09%
+Return on assets 0.7% 1.4% 2.8% 4.4% 4.2% 4.1% 3.6% 3.3% 3.5% 3.7% 3.7% 4.2% 4.1% 3.1% 4.2% 5.3% 5.1% 4.6% 4.3%
+Return on equity 2.0% 3.2% 8.0% 19.7% 24.0% 21.9% 19.5% 20.4% 20.9% 21.6% 20.1% 22.5% 20.2% 12.8% 17.4% 23.5% 22.1% 19.2% 18.1%
+Net NPA* 7% 5.50% 2.20% 0.80% 0.12% 0.19% 0.28% 0.45% 0.28% 0.44% 0.43% 0.63% 0.65% 0.75% 0.68% 0.34% 0.37% 0.44% 0.41%
+Provisioning coverage 30% 32% 55% 79% 89% 83% 76% 71% 77% 74% 70% 60% 60% 58% 58% 64% 57% 54% 60%
+CRAR (standalone) 40.7% 38.4% 25.9% 20.0% 17.5% 21.9% 19.1% 18.0% 19.5% 20.3% 24.7% 20.7% 25.0% 28.3% 27.2% 25.0% 22.5% 21.9% 21.6%
+Leverage ratio 2.6 2.5 3.8 5.9 6.4 5.3 6.2 6.8 6.3 6.6 5.4 6.3 5.1 4.7 4.9 5.1 4.9 4.7 4.8
+9
+Over the last 19 years, we have created one of India’s largest financial 
+services franchise, serving 130 MM customers, compounding AUM at 
+34% and profits at 45%, while delivering very low beta on portfolio 
+quality and a consistent ROE of 19%–21%. We remain excited about 
+the opportunities ahead.
+[[page 11]]
+10
+Let me now cover management’s assessment for FY27 
+Section 1
+Rear view of 
+Investor Day 2025
+Section 2
+Updated 
+management 
+assessment for 
+FY27
+Section 3
+Growth Context: 
+India and BFL
+Section 4
+LRS Strategy 
+FY2031 
+[[page 12]]
+FY27 is mostly done and we are in good shape
+# Particulars What we said Revised Assessment
+1 Customer franchise addition 15 - 17 MM 18 - 20 MM
+2 AUM growth 22% - 24% 26% - 28% 
+3 Net Interest Margin (NIM) Moderation 12 - 15 bps 15 - 20 bps
+4 Fee and other income 16% - 18% 16% - 18%
+5 Opex to Net total income improvement 25 - 40 bps 25 – 40 bps
+6 Credit cost 1.45% - 1.60% 1.45% - 1.50%
+7 Profitability (PAT Growth) Optimistic 30%+
+8 ROA 4.4% - 4.6% 4.5% - 4.7%
+9 ROE 19% - 20% 20% - 21%*
+10 GNPA < 1.4% 1.0% - 1.1%
+11 NNPA < 0.5% 0.40% - 0.45%
+12 FINAI Transformation AI across processes On track
+*Post capital raise, ROE would be 19-20% 11
+[[page 13]]
+12
+Let’s now look at India macro and how your company will 
+progress… 
+Section 1
+Rear view of 
+Investor Day 2025
+Section 2
+Updated 
+management 
+assessment for 
+FY27
+Section 3
+Growth Context: 
+India and BFL
+Section 4
+LRS Strategy 
+FY2031 
+[[page 14]]
+We are pretty excited about Viksit Bharat 2047. However, we believe 
+that next 10 years for India will be decisive. We intend to use the next 
+10 years to establish enduring leadership position in financial services 
+in India. In this context, let’s see how large India’s nominal GDP, 
+domestic credit and BFL could look like…
+India context
+13
+[[page 15]]
+605
+1,067
+1,678
+2,958
+3,710
+136 381 627
+1,155
+1,884
+3,471
+4,432
+32 64 124 197 347
+650
+1,251
+2,113
+4,068
+5,286
+FY05 FY10 FY15 FY16 FY20 FY26 FY27 FY31(E) FY36(E) FY40(E) FY45(E) FY47(E)
+Axis Title
+Source:  Actual GDP data from IMF till FY26
+Source: Nominal GDP in ₹ terms growth considered at 11% for FY27 as per GOI budget glance
+India’s nominal GDP has grown by 11.9% CAGR to ₹ 381 lakh crore
+in the last 22 years. Even if nominal GDP grows at 12%, it will be 
+₹ 1,067 lakh crore by FY36. These numbers may seem too big, so let’s 
+break them in 2 pitstops, 5 and 10 years from now. 
+22-year CAGR – 11.9%
+Nominal GDP ₹ lakh crore
+CAGR
+14%
+13%
+12%
+Pitstop 1 –
+5 years
+Pitstop 3 –
+20 years
+Pitstop 2 –
+10 years
+14
+[[page 16]]
+267 451 
+868 
+1,465 
+2,821 
+3,666 
+76 269 471
+947
+1,656
+3,330
+4,404
+12 37 68 113 234 271 491
+1,032
+1,869
+3,926
+5,283
+FY05 FY10 FY15 FY16 FY20 FY26 FY27 FY31(E) FY36(E) FY40(E) FY45(E) FY47(E)
+Axis Title
+Source: RBI Sectoral deployment by Bank and NBFC
+Total Credit in lakh crores = Banks + NBFC
+Credit growth and GDP are deeply connected. India’s domestic 
+credit has grown by 15% CAGR to ₹ 269 lakh crore in last 22 years. If domestic 
+credit continues to grow by 15%, it will be ₹ 947 lakh crore by FY36. 
+CAGR
+22-year CAGR – 15% 16%
+15%
+14%
+Pitstop 1 –
+5 years
+Pitstop 3 –
+20 years
+Pitstop 2 –
+10 years
+15
+[[page 17]]
+14.9 42
+96
+270
+408
+0.44 6.5 15.4 45
+107
+312
+480
+0.03 0.04 0.32 1.47 5.10 16
+48
+118
+361
+564
+FY08 FY10 FY15 FY16 FY20 FY26 FY27(E) FY31(E) FY36(E) FY40(E) FY45(E) FY47(E)
+Axis Title
+BFL’s long-term AUM growth guidance is 23-25%. At 25% CAGR, 
+our AUM will be ₹ 16 lakh crore by FY31 and ₹ 48 lakh crore by FY36. 
+In the process, our market share will increase from 2.4% in FY27 to 5% by 
+FY36.
+CAGR since inception – 34%
+BFL AUM in ₹ lakh crores
+CAGR
+25%
+24%
+23%
+Pitstop 1 –
+5 years
+Pitstop 3 –
+20 years
+Pitstop 2 –
+10 years
+16FY27 numbers are as per projections made by analysts
+[[page 18]]
+80
+226
+516
+1,453
+2,199
+2.0 35 83 243
+574
+1,681
+2,585
+0.0 0.1 1.4 7.3 25.8
+85 261
+637
+1,943
+3,036
+FY08 FY10 FY15 FY16 FY20 FY26 FY27 FY31(E) FY36(E) FY40(E) FY45(E) FY47(E)
+Axis Title
+BFL’s long-term profit guidance is 23-24%. At 24% CAGR, our 
+PBT will be ₹ 83K crore by FY31 & ₹ 2.43 lakh crore by FY36. We are 
+aiming for 25% CAGR over the next 10 years.
+CAGR since inception – 45%
+BFL PBT in ₹ thousand crores
+CAGR
+25%
+24%
+23%
+FY27 numbers are as per projections made by analysts
+Pitstop 1 –
+5 years
+Pitstop 3 –
+20 years
+Pitstop 2 –
+10 years
+17
+[[page 19]]
+In summary, we are pretty excited about India’s growth prospects. We 
+are even more excited about our prospects given strong franchise, 
+deep distribution, full product suite and a robust technology and AI 
+strategy. However, we operate in a VUCA world and I have concluded 
+that the only way to build a sustainable and profitable business is to 
+remain extremely agile, entrepreneurial and act quickly. It should help 
+us grow 2X of nominal GDP.
+18VUCA: Volatility, Uncertainty, Complexity, and Ambiguity
+[[page 20]]
+The key question is, how will we deliver this and get to ₹16 lakh crore 
+AUM and ₹83k crore profitability by FY31. Time to discuss LRS 
+FY31… 
+19
+[[page 21]]
+20
+Let me talk about our LRS strategy how BFL will look in FY31…  
+Section 1
+Rear view of 
+Investor Day 2025
+Section 2
+Updated 
+management 
+assessment for 
+FY27
+Section 3
+Growth Context: 
+India and BFL
+Section 4
+LRS Strategy 
+FY2031 
+[[page 22]]
+05 key pillars of LRS FY31
+OUR STRONG FOUNDATION
+➢ Acquire & cross-sell
+➢ Full product suite 
+➢ Deep distribution network
+➢ Large customer franchise
+➢ Lowest risk company
+➢ Scalable technology infra.
+➢ App, web, social, AI platforms
+➢ Digitization of all processes
+➢ Omnipresent
+➢ Attract & develop senior talent
+➢ Engage and empower
+➢ Technology leadership
+➢ Customer-centricity
+➢ AI-first enterprise architecture
+➢ Consumer AI platform
+➢ Expand omnipresence – MCPs, Voice, 
+Text
+DIGITAL AS FORCE MULTIPLIER
+FINAI AS AN ACCELERATOR TALENT 
+FACTORY  
+PRODUCTS & 
+DISTRIBUTION
+DIGITAL
+LEADERSHIP
+FINAILEADERSHIP
+TECHNOLOGY
+LEADERSHIP
+Pillar 1 Pillar 2
+Pillar 3Pillar 4
+21
+Pillar 5
+[[page 23]]
+Pillar 1
+# Customer franchise 138 MM 210 - 220 MM
+# Products 28 33
+# Geographic locations 4,230 5,500 – 5,800
+# Gold Loan branches 3,060 6,500 – 7,500
+# MFI branches 588 800 - 1,000
+Active distribution points 254K+ 400K+
+Risk Remain lowest risk company in India
+PRODUCTS AND DISTRIBUTION 
+22
+FY27
+Today
+FY31
+Medium-term goal
+[[page 24]]
+# Website traffic 680 MM 3.0 BN
+# Web URLs 3.5 L 32 L
+# App MAU 48 MM 123 MM
+Video views on Socials 1 BN 7 BN
+Payments MTU 12.5 MM 35 MM
+Digital business 60,000 Cr. 2,10,000 Cr.
+Data on cloud 100% 100%
+DIGITAL LEADERSHIP
+23
+FY27
+Today
+FY31
+Medium-term goal
+Pillar 2
+[[page 25]]
+Operating model
+• Digital operating model
+• 30% AI embeddings
+• Fixed UI
+• Mix of APIs and MCPs
+• AI-native operating model
+• 100% AI embeddings
+• Multi-modal headless UI
+• Agent-first technology architecture
+Data • Data lake - structured and unstructured • 30% vector embeddings • Graph database for relationships • 100% vector embeddings
+Intelligence layer • BRE • Risk scorecard • Neural network-based risk model for all products • BFL SLM
+Agent = Employee • Human coding • Agentic coding
+Cyber Security • VAPT of 30-60-90 days • Traditional parameters security • Patching cycle to 30-60-90 minutes • AI-enabled parameters security
+User Interface (UI) • Classic mode with AI embedding • Classic mode + Consumer AI mode
+FY27
+Today
+FY29
+Medium-term goal
+Pillar 3 AI
+24

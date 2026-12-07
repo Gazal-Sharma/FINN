@@ -656,5 +656,19 @@
   "why": "Routine analyst or investor meet intimation.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106880392": {
+  "category": "investor_meetings",
+  "tier": "hidden",
+  "why": "Routine analyst or investor meeting notification.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106880482": {
+  "category": "fund_raise",
+  "tier": "act",
+  "why": "Conversion of partly paid-up shares.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
