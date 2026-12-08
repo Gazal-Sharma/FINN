@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-07T18:41:52+05:30",
+ "generated_at": "2026-12-08T06:21:52+05:30",
  "sample": false,
  "last_session": "2026-12-07",
  "rules_version": "2026-11-15.1",
  "status": {
   "prices": {
    "ok": true,
-   "at": "2026-12-07T18:39:03+05:30",
+   "at": "2026-12-08T06:18:50+05:30",
    "note": "20/20 symbols"
   },
   "filings": {
    "ok": true,
-   "at": "2026-12-07T18:39:29+05:30",
-   "note": "158 filings; sources {'nse': 19}"
+   "at": "2026-12-08T06:19:15+05:30",
+   "note": "162 filings; sources {'nse': 19}"
   },
   "docs": {
    "ok": true,
-   "at": "2026-12-07T18:39:32+05:30",
-   "note": "3/3 PDFs extracted (3 wanted)"
+   "at": "2026-12-08T06:19:16+05:30",
+   "note": "1/1 PDFs extracted (1 wanted)"
   },
   "screener": {
    "ok": true,
@@ -46,7 +46,7 @@
   },
   "users": {
    "ok": true,
-   "at": "2026-12-07T18:39:00+05:30",
+   "at": "2026-12-08T06:18:48+05:30",
    "note": "1 accounts; 1 added stocks: TCS"
   }
  },
@@ -242,8 +242,8 @@
  ],
  "counts": {
   "act": 8,
-  "know": 28,
-  "hidden": 112
+  "know": 29,
+  "hidden": 116
  },
  "archive": {
   "from": "2025-12-08",
