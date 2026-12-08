@@ -670,5 +670,19 @@
   "why": "Conversion of partly paid-up shares.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106880943": {
+  "category": "press_release",
+  "tier": "know",
+  "why": "Clarification/verification of market rumour",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106881773": {
+  "category": "investor_meetings",
+  "tier": "hidden",
+  "why": "Prior intimation of investor meet",
+  "rule": "ai",
+  "source": "ai"
  }
 }
