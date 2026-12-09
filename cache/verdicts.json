@@ -684,5 +684,12 @@
   "why": "Prior intimation of investor meet",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106882580": {
+  "category": "investor_meetings",
+  "tier": "hidden",
+  "why": "Routine schedule of investor meets disclosed.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

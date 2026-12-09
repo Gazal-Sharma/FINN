@@ -1,12 +1,12 @@
 {
  "window": [
   "2024-11-07",
-  "2026-12-08"
+  "2026-12-09"
  ],
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7298,
+  "n": 7312,
   "big_rate": 0.05,
   "median_z": 0.54
  },
@@ -16,7 +16,7 @@
    "tier": "ai",
    "n": 17,
    "big_rate": 0.059,
-   "lift": 1.19,
+   "lift": 1.18,
    "median_z": 0.56,
    "median_volx": 0.84,
    "decision": "demote",
@@ -25,9 +25,9 @@
   "investor_meet": {
    "label": "Investor meeting",
    "tier": "hidden",
-   "n": 393,
-   "big_rate": 0.071,
-   "lift": 1.44,
+   "n": 395,
+   "big_rate": 0.073,
+   "lift": 1.48,
    "median_z": 0.56,
    "median_volx": 0.8,
    "decision": "keep",
@@ -38,22 +38,11 @@
    "tier": "ai",
    "n": 1,
    "big_rate": 1.0,
-   "lift": 20.16,
+   "lift": 20.14,
    "median_z": 2.0,
    "median_volx": 0.77,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
-  },
-  "transcript": {
-   "label": "Concall transcript out (feeds the promise ledger)",
-   "tier": "know",
-   "n": 63,
-   "big_rate": 0.063,
-   "lift": 1.28,
-   "median_z": 0.66,
-   "median_volx": 0.78,
-   "decision": "keep",
-   "why": ""
   },
   "newspaper": {
    "label": "Newspaper ad copy",
@@ -66,12 +55,23 @@
    "decision": "keep",
    "why": ""
   },
+  "transcript": {
+   "label": "Concall transcript out (feeds the promise ledger)",
+   "tier": "know",
+   "n": 63,
+   "big_rate": 0.063,
+   "lift": 1.28,
+   "median_z": 0.66,
+   "median_volx": 0.78,
+   "decision": "keep",
+   "why": ""
+  },
   "results_outcome": {
    "label": "Quarterly results filed",
    "tier": "act",
    "n": 88,
    "big_rate": 0.273,
-   "lift": 5.5,
+   "lift": 5.49,
    "median_z": 1.3,
    "median_volx": 2.04,
    "decision": "keep",
@@ -128,7 +128,7 @@
    "big_rate": 0.088,
    "lift": 1.77,
    "median_z": 0.62,
-   "median_volx": 0.81,
+   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -181,7 +181,7 @@
    "tier": "know",
    "n": 30,
    "big_rate": 0.3,
-   "lift": 6.05,
+   "lift": 6.04,
    "median_z": 1.19,
    "median_volx": 1.99,
    "decision": "keep",
@@ -192,7 +192,7 @@
    "tier": "act",
    "n": 6,
    "big_rate": 0.333,
-   "lift": 6.72,
+   "lift": 6.71,
    "median_z": 0.71,
    "median_volx": 1.08,
    "decision": "keep",
@@ -260,7 +260,7 @@
    "big_rate": 0.0,
    "lift": 0.0,
    "median_z": 0.41,
-   "median_volx": 0.96,
+   "median_volx": 0.94,
    "decision": "keep",
    "why": "only 10 past examples; kept by judgment"
   },
@@ -335,7 +335,7 @@
    "tier": "ai",
    "n": 3,
    "big_rate": 0.333,
-   "lift": 6.72,
+   "lift": 6.71,
    "median_z": 1.11,
    "median_volx": 1.31,
    "decision": "keep",
@@ -366,20 +366,20 @@
   "ai:investor_meetings": {
    "label": "AI-judged investor_meetings",
    "tier": "ai",
-   "n": 16,
-   "big_rate": 0.062,
-   "lift": 1.26,
+   "n": 18,
+   "big_rate": 0.056,
+   "lift": 1.12,
    "median_z": 0.83,
    "median_volx": 0.65,
-   "decision": "keep",
-   "why": ""
+   "decision": "demote",
+   "why": "moved the stock ≥2× usual 6% of the time vs 5% on an ordinary day"
   },
   "ai:litigation": {
    "label": "AI-judged litigation",
    "tier": "ai",
    "n": 2,
    "big_rate": 0.5,
-   "lift": 10.08,
+   "lift": 10.07,
    "median_z": 1.26,
    "median_volx": 0.61,
    "decision": "keep",
@@ -456,7 +456,7 @@
    "tier": "know",
    "n": 94,
    "big_rate": 0.085,
-   "lift": 1.72,
+   "lift": 1.71,
    "median_z": 0.62,
    "median_volx": 0.78,
    "decision": "keep",
