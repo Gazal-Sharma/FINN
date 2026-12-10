@@ -691,5 +691,12 @@
   "why": "Routine schedule of investor meets disclosed.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106884003": {
+  "category": "fund_raise",
+  "tier": "know",
+  "why": "Priced USD 60 million senior unsecured notes.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

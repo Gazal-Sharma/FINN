@@ -949,3 +949,13 @@
 {"at": "2026-12-10T07:18:00.654406+05:30", "ticker": "DIXON", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-10T07:18:00.661958+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-10T07:18:00.662086+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:11.734386+05:30", "ticker": "batch", "task": "classify", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 430, "out": 33, "cache_hit": false, "list_usd": 5.6e-05}
+{"at": "2026-12-10T23:33:16.431853+05:30", "ticker": "ICICIBANK", "task": "summarize", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 785, "out": 41, "cache_hit": false, "list_usd": 9.5e-05}
+{"at": "2026-12-10T23:33:16.436430+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.444036+05:30", "ticker": "SUNPHARMA", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.447841+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.447957+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.450316+05:30", "ticker": "BAJFINANCE", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.454016+05:30", "ticker": "DIXON", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.461249+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-10T23:33:16.461387+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.1-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}

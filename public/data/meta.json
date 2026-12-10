@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-10T07:18:01+05:30",
+ "generated_at": "2026-12-10T23:33:17+05:30",
  "sample": false,
- "last_session": "2026-12-09",
+ "last_session": "2026-12-10",
  "rules_version": "2026-11-15.1",
  "status": {
   "prices": {
    "ok": true,
-   "at": "2026-12-10T07:16:19+05:30",
+   "at": "2026-12-10T23:30:24+05:30",
    "note": "20/20 symbols"
   },
   "filings": {
    "ok": true,
-   "at": "2026-12-10T07:17:58+05:30",
-   "note": "0 filings; sources {'bse': 2}; errors: INFY: nse: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=INF | HCLTECH: nse: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=HCL | "
+   "at": "2026-12-10T23:30:49+05:30",
+   "note": "171 filings; sources {'nse': 19}"
   },
   "docs": {
    "ok": true,
-   "at": "2026-12-10T07:17:59+05:30",
-   "note": "0/0 PDFs extracted (0 wanted)"
+   "at": "2026-12-10T23:30:50+05:30",
+   "note": "1/1 PDFs extracted (1 wanted)"
   },
   "screener": {
    "ok": true,
-   "at": "2026-12-09T22:00:29+05:30",
+   "at": "2026-12-10T23:32:12+05:30",
    "note": "23/23"
   },
   "symbols": {
@@ -31,7 +31,7 @@
   },
   "transcripts": {
    "ok": true,
-   "at": "2026-12-09T22:01:16+05:30",
+   "at": "2026-12-10T23:33:02+05:30",
    "note": "DIXON:4 ASIANPAINT:4 HCLTECH:4 PERSISTENT:4 HDFCBANK:4 ICICIBANK:4 BAJFINANCE:4 CDSL:4 TITAN:4 TRENT:0 ETERNAL:4 LT:4 RELIANCE:4 BHARTIARTL:4 SUNPHARMA:4 MARUTI:1 INDIGO:4 INFY:4 KPITTECH:4 POLYCAB:4 TATAPOWER:4 DMART:4"
   },
   "backfill": {
@@ -46,7 +46,7 @@
   },
   "users": {
    "ok": true,
-   "at": "2026-12-10T07:16:17+05:30",
+   "at": "2026-12-10T23:30:21+05:30",
    "note": "1 accounts; 1 added stocks: TCS"
   }
  },
@@ -242,11 +242,11 @@
  ],
  "counts": {
   "act": 8,
-  "know": 32,
-  "hidden": 117
+  "know": 33,
+  "hidden": 118
  },
  "archive": {
-  "from": "2025-12-10",
-  "to": "2026-11-09"
+  "from": "2025-12-11",
+  "to": "2026-11-10"
  }
 }
