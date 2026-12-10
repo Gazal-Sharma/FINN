@@ -1,18 +1,18 @@
 {
  "prices": {
   "ok": true,
-  "at": "2026-12-09T21:58:39+05:30",
+  "at": "2026-12-10T07:16:19+05:30",
   "note": "20/20 symbols"
  },
  "filings": {
   "ok": true,
-  "at": "2026-12-09T21:59:09+05:30",
-  "note": "177 filings; sources {'nse': 19}"
+  "at": "2026-12-10T07:17:58+05:30",
+  "note": "0 filings; sources {'bse': 2}; errors: INFY: nse: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=INF | HCLTECH: nse: 403 Client Error: Forbidden for url: https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=HCL | "
  },
  "docs": {
   "ok": true,
-  "at": "2026-12-09T21:59:10+05:30",
-  "note": "1/1 PDFs extracted (1 wanted)"
+  "at": "2026-12-10T07:17:59+05:30",
+  "note": "0/0 PDFs extracted (0 wanted)"
  },
  "screener": {
   "ok": true,
@@ -41,7 +41,7 @@
  },
  "users": {
   "ok": true,
-  "at": "2026-12-09T21:58:36+05:30",
+  "at": "2026-12-10T07:16:17+05:30",
   "note": "1 accounts; 1 added stocks: TCS"
  }
 }
