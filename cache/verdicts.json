@@ -698,5 +698,26 @@
   "why": "Priced USD 60 million senior unsecured notes.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106884602": {
+  "category": "litigation",
+  "tier": "act",
+  "why": "Update on significant government gas migration claims.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106885324": {
+  "category": "unclassified",
+  "tier": "hidden",
+  "why": "Routine update about subsidiary company.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106884846": {
+  "category": "litigation",
+  "tier": "act",
+  "why": "Notice received regarding Competition Commission of India matter.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

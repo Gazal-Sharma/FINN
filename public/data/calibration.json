@@ -6,7 +6,7 @@
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7342,
+  "n": 7340,
   "big_rate": 0.05,
   "median_z": 0.54
  },
@@ -38,7 +38,7 @@
    "tier": "ai",
    "n": 1,
    "big_rate": 1.0,
-   "lift": 20.17,
+   "lift": 20.16,
    "median_z": 2.0,
    "median_volx": 0.77,
    "decision": "keep",
@@ -58,8 +58,8 @@
   "newspaper": {
    "label": "Newspaper ad copy",
    "tier": "hidden",
-   "n": 160,
-   "big_rate": 0.044,
+   "n": 161,
+   "big_rate": 0.043,
    "lift": 0.88,
    "median_z": 0.56,
    "median_volx": 0.8,
@@ -113,9 +113,9 @@
   "esop": {
    "label": "ESOP / RSU allotment",
    "tier": "hidden",
-   "n": 177,
+   "n": 178,
    "big_rate": 0.079,
-   "lift": 1.6,
+   "lift": 1.59,
    "median_z": 0.63,
    "median_volx": 0.95,
    "decision": "keep",
@@ -170,7 +170,7 @@
    "tier": "act",
    "n": 73,
    "big_rate": 0.055,
-   "lift": 1.11,
+   "lift": 1.1,
    "median_z": 0.62,
    "median_volx": 0.93,
    "decision": "keep",
@@ -198,17 +198,6 @@
    "decision": "keep",
    "why": "only 6 past examples; kept by judgment"
   },
-  "ai:M&A": {
-   "label": "AI-judged M&A",
-   "tier": "ai",
-   "n": 4,
-   "big_rate": 0.0,
-   "lift": 0.0,
-   "median_z": 0.93,
-   "median_volx": 0.97,
-   "decision": "keep",
-   "why": "only 4 past examples; kept by judgment"
-  },
   "rta": {
    "label": "Registrar / share-transfer change",
    "tier": "hidden",
@@ -220,14 +209,25 @@
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
   },
+  "ai:M&A": {
+   "label": "AI-judged M&A",
+   "tier": "ai",
+   "n": 4,
+   "big_rate": 0.0,
+   "lift": 0.0,
+   "median_z": 0.93,
+   "median_volx": 0.97,
+   "decision": "keep",
+   "why": "only 4 past examples; kept by judgment"
+  },
   "litigation": {
    "label": "Legal / regulatory action",
    "tier": "know",
-   "n": 17,
-   "big_rate": 0.118,
-   "lift": 2.37,
-   "median_z": 0.79,
-   "median_volx": 1.01,
+   "n": 18,
+   "big_rate": 0.111,
+   "lift": 2.24,
+   "median_z": 0.7,
+   "median_volx": 0.97,
    "decision": "keep",
    "why": "risk signal; kept regardless of price reaction"
   },
@@ -377,13 +377,13 @@
   "ai:litigation": {
    "label": "AI-judged litigation",
    "tier": "ai",
-   "n": 2,
-   "big_rate": 0.5,
-   "lift": 10.09,
-   "median_z": 1.26,
-   "median_volx": 0.61,
+   "n": 4,
+   "big_rate": 0.25,
+   "lift": 5.04,
+   "median_z": 0.22,
+   "median_volx": 0.35,
    "decision": "keep",
-   "why": "only 2 past examples; kept by judgment"
+   "why": "only 4 past examples; kept by judgment"
   },
   "ai:results": {
    "label": "AI-judged results",
