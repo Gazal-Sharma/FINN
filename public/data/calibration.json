@@ -116,7 +116,7 @@
    "n": 178,
    "big_rate": 0.079,
    "lift": 1.59,
-   "median_z": 0.63,
+   "median_z": 0.64,
    "median_volx": 0.95,
    "decision": "keep",
    "why": ""
@@ -160,7 +160,7 @@
    "n": 32,
    "big_rate": 0.062,
    "lift": 1.26,
-   "median_z": 0.71,
+   "median_z": 0.76,
    "median_volx": 0.78,
    "decision": "keep",
    "why": ""
@@ -198,17 +198,6 @@
    "decision": "keep",
    "why": "only 6 past examples; kept by judgment"
   },
-  "rta": {
-   "label": "Registrar / share-transfer change",
-   "tier": "hidden",
-   "n": 4,
-   "big_rate": 0.0,
-   "lift": 0.0,
-   "median_z": 0.3,
-   "median_volx": 0.99,
-   "decision": "keep",
-   "why": "only 4 past examples; kept by judgment"
-  },
   "ai:M&A": {
    "label": "AI-judged M&A",
    "tier": "ai",
@@ -217,6 +206,17 @@
    "lift": 0.0,
    "median_z": 0.93,
    "median_volx": 0.97,
+   "decision": "keep",
+   "why": "only 4 past examples; kept by judgment"
+  },
+  "rta": {
+   "label": "Registrar / share-transfer change",
+   "tier": "hidden",
+   "n": 4,
+   "big_rate": 0.0,
+   "lift": 0.0,
+   "median_z": 0.3,
+   "median_volx": 0.99,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
   },
@@ -259,7 +259,7 @@
    "n": 11,
    "big_rate": 0.0,
    "lift": 0.0,
-   "median_z": 0.41,
+   "median_z": 0.42,
    "median_volx": 0.92,
    "decision": "keep",
    "why": "only 11 past examples; kept by judgment"
@@ -380,7 +380,7 @@
    "n": 4,
    "big_rate": 0.25,
    "lift": 5.04,
-   "median_z": 0.22,
+   "median_z": 0.35,
    "median_volx": 0.35,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
