@@ -77,17 +77,6 @@
    "decision": "keep",
    "why": ""
   },
-  "press_release": {
-   "label": "Press release",
-   "tier": "know",
-   "n": 213,
-   "big_rate": 0.085,
-   "lift": 1.7,
-   "median_z": 0.62,
-   "median_volx": 0.86,
-   "decision": "keep",
-   "why": ""
-  },
   "ai:earnings_call": {
    "label": "AI-judged earnings_call",
    "tier": "ai",
@@ -98,6 +87,17 @@
    "median_volx": 1.48,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
+  },
+  "press_release": {
+   "label": "Press release",
+   "tier": "know",
+   "n": 213,
+   "big_rate": 0.085,
+   "lift": 1.7,
+   "median_z": 0.62,
+   "median_volx": 0.86,
+   "decision": "keep",
+   "why": ""
   },
   "certificates": {
    "label": "Compliance certificate",
@@ -116,7 +116,7 @@
    "n": 178,
    "big_rate": 0.079,
    "lift": 1.59,
-   "median_z": 0.64,
+   "median_z": 0.63,
    "median_volx": 0.95,
    "decision": "keep",
    "why": ""
@@ -160,8 +160,8 @@
    "n": 32,
    "big_rate": 0.062,
    "lift": 1.26,
-   "median_z": 0.76,
-   "median_volx": 0.78,
+   "median_z": 0.71,
+   "median_volx": 0.81,
    "decision": "keep",
    "why": ""
   },
@@ -259,7 +259,7 @@
    "n": 11,
    "big_rate": 0.0,
    "lift": 0.0,
-   "median_z": 0.42,
+   "median_z": 0.41,
    "median_volx": 0.92,
    "decision": "keep",
    "why": "only 11 past examples; kept by judgment"
@@ -270,8 +270,8 @@
    "n": 38,
    "big_rate": 0.053,
    "lift": 1.06,
-   "median_z": 0.63,
-   "median_volx": 0.86,
+   "median_z": 0.6,
+   "median_volx": 0.87,
    "decision": "demote",
    "why": "moved the stock ≥2× usual 5% of the time vs 5% on an ordinary day"
   },
@@ -380,8 +380,8 @@
    "n": 4,
    "big_rate": 0.25,
    "lift": 5.04,
-   "median_z": 0.35,
-   "median_volx": 0.35,
+   "median_z": 0.14,
+   "median_volx": 0.64,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
   },

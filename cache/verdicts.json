@@ -719,5 +719,12 @@
   "why": "Notice received regarding Competition Commission of India matter.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106885745": {
+  "category": "results",
+  "tier": "act",
+  "why": "Supplier fire halts manufacturing operations in Haryana.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
