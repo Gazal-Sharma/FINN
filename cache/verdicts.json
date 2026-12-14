@@ -726,5 +726,26 @@
   "why": "Supplier fire halts manufacturing operations in Haryana.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106886669": {
+  "category": "M&A",
+  "tier": "act",
+  "why": "Strategic tie-up with NVIDIA and share subscription.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106886189": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "General update without material details.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106886511": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Routine corporate point of view publication.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

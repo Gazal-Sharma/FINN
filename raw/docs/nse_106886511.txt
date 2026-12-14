@@ -1,0 +1,306 @@
+
+[[page 1]]
+ 
+ 
+9th Floor Nirmal Building Nariman Point Mumbai 400 021 
+Tel 91 22 6778 9595 Fax 91 22 6630 3672 e-mail corporate.office@tcs.com website www.tcs.com 
+Registered Office 9th Floor Nirmal Building Nariman Point Mumbai 400 021 
+Corporate Identity No. (CIN): L22210MH1995PLC084781 
+TCS/SE/134/2026-27 
+ 
+December 14, 2026 
+ 
+National Stock Exchange of India Limited              BSE Limited 
+     Exchange Plaza, C-1, Block G,               P. J. Towers,  
+Bandra Kurla Complex, Bandra (East),                                 Dalal Street, 
+Mumbai - 400051                       Mumbai - 400001 
+Symbol - TCS      Scrip Code No. - 532540 
+  
+Dear Sirs, 
+ 
+Sub: Enterprise Cyber Resilience – TCS PoV 
+ 
+We enclose herewith the presentation titled, “Enterprise Cyber Resilience: Why cyber resilience and 
+cryptographic transformation must become an enterprise capability”. 
+ 
+Dr Harrick Vin, Chief Technology Officer, Tata Consultancy Services, outlined the emerging 
+opportunities in enterprise cybersecurity as rapid advances in AI and quantum computing underscore the 
+growing importance of cyber resilience and crypto agility. 
+ 
+Dr Harrick Vin, Chief Technology Officer, Tata Consultancy Services, “Cyber resilience and crypto-
+agility have become centerstage with recent advances in AI and quantum computing, accelerating the 
+need for enterprises to build this as a core capability. Having anticipated this shift, we have invested over 
+the past decade in cybersecurity research, post-quantum cryptography and IP-led innovations spanning 
+discovery, risk assessment, migration intelligence, and automated remediation.  
+ 
+We are now combining these innovations and our deep contextual knowledge about enterprises' 
+technology and business process landscape to enable enterprise-wide cyber resilience and cryptographic 
+transformation at scale. We see a significant opportunity to partner with our clients here, extending well 
+beyond the immediate transition to quantum-safe cryptography.” 
+  
+Thanking you, 
+  
+Yours faithfully, 
+For Tata Consultancy Services Limited  
+ 
+ 
+Yashaswin Sheth 
+Company Secretary 
+ACS 15388 
+ 
+Encl: As above 
+[[page 2]]
+TCS Point of View
+December 14, 2026 
+Enterprise cyber resilience
+Why cyber resilience & cryptographic transformation 
+must become an enterprise capability
+[[page 3]]
+Today’s reality | Cyber-resilience in focus
+2
+Core issue: Asymmetric velocity and fragile fixes
+oIndustrialized vulnerability discovery
+vAI agents find deep, previously hidden vulnerabilities at machine speed
+oEmergency out-of-band & fragile patching
+vShrinking remediation windows (hours & days, from months) 
+vLLM-generated fixes break complex business logic & downstream dependencies
+Key enterprise challenges
+oTechnology debt and architectural complexity 
+oVerification bottleneck
+oSkill gaps (to understand system consequences)
+oSpeed of response & recovery 
+Sharp rise in operational instability & outages
+Across applications, IT and OT infrastructure, identities, certificates, 
+protocols, devices, SaaS suppliers, workflows, … 
+[[page 4]]
+Today’s reality | Enterprise imperatives & TCS opportunity
+3
+oExploitability-based prioritization & remediation
+vCombine software BOM, architectural dependencies, reachability to determine risk & priorities
+oAI-powered verification-as-a-service factory
+vAutomated exploit simulation; execution-grounded verification (beyond static code checking)
+vTesting in isolated digital-twin testing environment
+oResilient by-design systems 
+vRearchitect systems into modular architectures with visible dependencies &  run-time observability
+vTechnology modernization 
+oAI-led incident response & recovery (beyond vulnerability management)
+vManaged detection and response (MDR)
+vAI-led security operations (SOC) 
+vContinuous threat exposure management (CTEM)
+vIncident response and recovery
+[[page 5]]
+Tomorrow’s problem | Cryptography hardness under threat
+4
+Today's public-key cryptography
+RSA safe only while factoring large 
+numbers stays hard
+ECC safe only while discrete 
+logarithms stay hard
+Security holds only 
+as long as the math stays hard!
+Two forces now threaten it, and neither can be scheduled
+Quantum computing
+Shor (1994) showed a capable quantum computer breaks RSA and ECC. 
+The attack is known; only fault-tolerant hardware is missing.
+AI as mathematician
+AI is resolving problems open for over 150 years. 2 of 7 “Millenium Prize” 
+problems solved. Could an efficient factoring algorithm be next?
+No algorithm is forever
+Even today's NIST post-quantum standards cannot be assumed safe 
+forever, so enterprises must be able to change cryptography again.
+[[page 6]]
+Why now | 2027 is the new 2030
+Five days in December 2026
+Dec 2
+US NSA
+Tells national security 
+system owners to 
+move to PQC 
+immediately
+Dec 2
+8 tech leaders
+Amazon, Anthropic, 
+Apple, Cloudflare, 
+Google, Microsoft, 
+OpenAI, Oracle back 
+the guidance
+Dec 3
+Cloudflare
+Pulls full PQ readiness 
+from 2029 to end-
+2027, and holds 
+critical vendors to it
+Dec 5
+Anthropic & 
+OpenAI
+Pull their own 
+migrations forward to 
+H1 2027
+2030
+2027is the new planning date
+The market moves before regulators, and an enterpriseinheritseveryone's deadline
+2027
+US CNSA 2.0 (Jan)
+Chrome change (Mar)
+FINMA roadmaps (mid)
+2028
+UK migration
+plans
+2030
+EU high-risk systems
+HKMA readiness
+US key establishment
+2031
+US signatures
+UK priority systems
+2035
+EU & UK
+all systems
+Canada (OSFI) and 
+India (RBI Q-SAFE) 
+are also moving. 
+5
+[[page 7]]
+The exposure | Already here, and almost no one is ready
+Harvest now, decrypt later
+Adversaries copy encrypted data today and exploitit once they can 
+break it. The theft happens now; only the exploitationis deferred.
+Today
+How long data must 
+stay secret Customer, health, M&A data, keys: 10+ years
+When today's crypto 
+could fail Shrinking
+Exposed today
+The test: if data must stay confidential longer than today's crypto 
+will last, you are already exposed.
+7%
+have deployed quantum-safe or 
+hybrid crypto1
+81%
+say their crypto libraries and 
+HSMs are not ready2
+2.3/10
+Hong Kong banking-sector 
+readiness score3
+8%
+of Swiss financial institutions 
+have a PQC roadmap4
+~2x  the cost of a rushed migration vs an orderly one5
+6
+Sources: 1. DigiCert Quantum Readiness Outlook 2026.  2. Trusted Computing Group survey.  3. HKMA Quantum Preparedness Index. 4. Deloitte on FINMA expectations. 5. BCG bank migration cost (PYMNTS)
+[[page 8]]
+The long game | Crypto-agility as a lasting capability
+Crypto-agility as an enterprise capability
+oPQC is the trigger … 
+oAlgorithms, standards and threats keep changing
+oEven NIST PQC standards cannot be assumed safe forever
+oRepeated big-bang projects are costly and disruptive
+Crypto-agility
+Discover
+Assess
+Decide
+Change
+Validate
+Learn
+Crypto-agility: Perpetual modernization as arecurring program, not one-off projects
+7
+[[page 9]]
+Why TCS | A seven-stage enterprise transformation methodology
+Crypto-agility & cyber-resilience touches apps, identities, certificates, protocols, devices, 
+suppliers and workflows: Data in motion & data at rest!
+Discovery
+Find cyber & 
+crypto BOM
+Risk
+assessment
+Where exposure
+is greatest
+Prioritization
+Data lifetime x
+criticality
+Recommen-
+dation
+Right algorithm
+per system
+Migration
+planning
+Feasible,
+sequenced waves
+Remediation
+Largest block
+of work
+Validation
+Interop and
+evidence
+Discovery tools
+tell you what is vulnerable
+Migration intelligence
+tells you what is the target state, what to 
+change first, in what order, and how to test
+>
+AI is on both sides, and it is the fastest route to migration intelligence
+8
+[[page 10]]
+Why TCS | We saw this coming: a decade of foresight & preparedness
+~2016
+TCS R&I begins PQC research 
+as NIST launches its 
+standardization competition
+Framework
+Seven-stage TCS Quantum 
+Crypto Agility Framework guides 
+research, IP and delivery
+2023
+Collaboration with PQShield
+Today
+Live programs at major banks; 
+CypherQrypt platform being 
+built
+23 patent applications
+20distinct inventions
+plus publications, prototypes 
+& customer pilots
+Cryptographic 
+discovery
+Quantum-risk 
+assessment
+PQC 
+recommendation
+Migration planning & 
+optimization
+Automated 
+remediation
+ Crypto-agility
+9
+[[page 11]]
+Why TCS | Migration brain + ecosystem + delivery at scale, proven
+TCS IP
+Ecosystem tools
+(hands & feet)
+Dependency
+mapping
+Context-aware
+decisions
+Orchestrate
+execution
+Continuous
+learning
+Migrationbrain
++ TCS enterprise context at scale for remediation
+Proven where it's hardest
+Fortune 200 European bank
+~28,000 servers, 3,000+ apps, 3,400 network devices: multi-year 
+transformation
+Nordic bank
+5-app pilot with a hardware vault grew into a Quantum-Safe Factory
+US investment bank
+PQC readiness of ~100 technology vendors assessed
+Client zero
+TCS BaNCS and Ultimatix inventoried with our own IP; new wins in 
+Middle East banking and mining
+10
+[[page 12]]
+Thank you!
+Enterprise cyber resilience
+Why cyber resilience & cryptographic transformation 
+must become an enterprise capability

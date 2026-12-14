@@ -1,0 +1,208 @@
+
+[[page 1]]
+ 
+Registered Office: Larsen & Toubro Limited 
+L&T House, Ballard Estate, Narottam Morarjee Marg, Mumbai - 400 001, INDIA 
+Tel: +91 22 6752 5656   www.Larsentoubro.com 
+CIN: L99999MH1946PLC004768 
+Larsen & Toubro Limited 
+Secretarial Department 
+Landmark, 'A' Wing, Gr. Floor, Suren Road 
+Off Andheri-Kurla Road, Chakala  
+Andheri (East), Mumbai - 400 093, INDIA 
+Tel: +91 022 6134 2655 
+Email: IGRC@Larsentoubro.com 
+SEC/2026                    December 14, 2026 
+ 
+BSE Limited 
+Phiroze Jejeebhoy Towers, 
+Dalal Street, 
+MUMBAI - 400 001 
+STOCK CODE: 500510 
+National Stock Exchange of India Limited 
+Exchange Plaza, 5th Floor, Plot No. C/1, G 
+Block, Bandra-Kurla Complex 
+Bandra (E), Mumbai - 400 051 
+STOCK CODE: LT 
+ 
+Dear Sir(s)/Madam(s), 
+ 
+Sub: Execution of Shareholders’ Agreement and Share Subscription Agreement by 
+Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA 
+Corporation and allotment of shares subscribed 
+ 
+In terms of Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) 
+Regulations, 2015 (“SEBI Listing Regulations”), we wish to inform you that Vyoma.AI Limited 
+(“Vyoma”), a wholly owned subsidiary of Larsen & Toubro Limited (the “Company”), and 
+LTN Compute Private Limited (“LTN Compute”), a subsidiary of Vyoma, have today entered 
+into a Share Subscription Agreement (“SSA”) and a Shareholders’ Agreement (“SHA”) 
+(collectively, the “Agreements”) with NVIDIA Corporation (“NVIDIA”) for an investment in 
+LTN Compute by NVIDIA and have subscribed to the shares of LTN Compute. Further, Vyoma 
+has also subscribed to additional shares of LTN Compute.  
+ 
+Pursuant to the Agreements and allotment of shares subscribed, NVIDIA holds 14.04% 
+shareholding of LTN Compute, and Vyoma holds the 85.96% shareholding of LTN Compute.   
+ 
+The detailed disclosures as required to be furnished pursuant to the SEBI Listing Regulations 
+read with SEBI Master Circular HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 
+30, 2026 (“SEBI Master Circular”) are enclosed as an Annexure. 
+ 
+You are requested to take the above on record. 
+ 
+Thanking you 
+ 
+Yours faithfully,  
+For Larsen & Toubro Limited 
+ 
+ 
+Subramanian Narayan 
+Company Secretary & Compliance Officer 
+(ACS 16354) 
+Encl.: As above 
+e LARSEN & TOUBRO 
+An ISO 9001:2015 Certified Department 
+[[page 2]]
+ 
+Registered Office: Larsen & Toubro Limited 
+L&T House, Ballard Estate, Narottam Morarjee Marg, Mumbai - 400 001, INDIA 
+Tel: +91 22 6752 5656   www.Larsentoubro.com 
+CIN: L99999MH1946PLC004768 
+Larsen & Toubro Limited 
+Secretarial Department 
+Landmark, 'A' Wing, Gr. Floor, Suren Road 
+Off Andheri-Kurla Road, Chakala  
+Andheri (East), Mumbai - 400 093, INDIA 
+Tel: +91 022 6134 2655 
+Email: IGRC@Larsentoubro.com 
+Annexure  
+ 
+Disclosure under Regulation 30 of the SEBI Listing Regulations read with SEBI Master 
+Circular dated January 30, 2026 
+ 
+Name of the entity(ies) with whom 
+agreement/JV is signed;  
+ 
+The Agreements have been executed among: (a) Vyoma; (b) 
+LTN Compute; and (c) NVIDIA. 
+Area of agreement/JV; Artificial Intelligence (“AI”) infrastructure, data centres and 
+high-performance computing.  
+Domestic/international; The Agreements involve an international transaction. LTN 
+Compute and Vyoma are companies incorporated in India. 
+NVIDIA is a corporation incorporated in Delaware, United 
+States of America.  
+Pursuant to the Agreements, NVIDIA has subscribed to the 
+equity share capital of LTN Compute. Also, Vyoma has 
+subscribed to additional equity shares of LTN Compute.  
+Shareholding Percentage; Pursuant to the above transaction, Vyoma, a wholly owned 
+subsidiary of the Company now holds 85.96% shareholding in 
+LTN Compute and the balance 14.04% shareholding in LTN 
+Compute is held by Nvidia.   
+Scope of business operation of 
+agreement/JV; 
+LTN Compute is engaged in the business of design, 
+development, establishment, ownership, operation, 
+management and scaling of Artificial Intelligence (“AI”) 
+infrastructure in India, with a focus on building India-centric 
+secure AI compute, cloud and data infrastructure across one 
+or more data centers. 
+Details of consideration paid / received in 
+agreement/JV; 
+In terms of the transaction proposed under the Agreements, 
+NVIDIA has subscribed (through a preferential allotment on a 
+private placement basis) to 2,186 equity shares having face 
+value of ₹100 per share (“Equity Shares”) of LTN Compute, at                
+₹ 10,00,000 per share for cash consideration with an aggregate 
+subscription amount of ₹218.60 Crores, representing 14.04% of 
+the share capital of LTN Compute, in compliance with pricing 
+guidelines under the Foreign Exchange Management Act, 1999 
+and the rules and regulations thereunder and the shares are 
+allotted. Nvidia is the minority shareholder of LTN Compute.  
+e LARSEN & TOUBRO 
+An ISO 9001:2015 Certified Department 
+[[page 3]]
+ 
+Registered Office: Larsen & Toubro Limited 
+L&T House, Ballard Estate, Narottam Morarjee Marg, Mumbai - 400 001, INDIA 
+Tel: +91 22 6752 5656   www.Larsentoubro.com 
+CIN: L99999MH1946PLC004768 
+Larsen & Toubro Limited 
+Secretarial Department 
+Landmark, 'A' Wing, Gr. Floor, Suren Road 
+Off Andheri-Kurla Road, Chakala  
+Andheri (East), Mumbai - 400 093, INDIA 
+Tel: +91 022 6134 2655 
+Email: IGRC@Larsentoubro.com 
+ 
+Further, Vyoma has subscribed (through a preferential 
+allotment on a private placement basis) to 12,385 additional 
+Equity Shares having face value of ₹100 per share (“Equity 
+Shares”) of LTN Compute at ₹ 10,00,000 per share for cash 
+consideration with an aggregate subscription amount of 
+₹1238.50 Crores, such that, upon consummation of the 
+subscription by Nvidia under the Agreements, Vyoma will hold 
+85.96% majority of the share capital of LTN Compute and the 
+said shares are allotted. 
+Significant terms and conditions of 
+agreement/JV in brief; 
+The SSA executed among Vyoma, LTN Compute and NVIDIA 
+sets out the terms and conditions for subscription to Equity 
+Shares of LTN Compute by NVIDIA, subject to customary 
+conditions, representations and warranties.  
+ 
+The SHA executed among Vyoma, LTN Compute and NVIDIA 
+records the mutual understanding of the parties with respect 
+to, amongst others, management of the affairs of LTN 
+Compute and certain inter se rights and obligations by virtue 
+of their shareholding in LTN Compute. Pursuant to the SHA, 
+Vyoma will have the right to appoint majority of the directors 
+on the board of directors of LTN Compute and nominate the 
+management team of LTN Compute. The SHA also sets out 
+customary restrictions on transfer of shares held by NVIDIA 
+and Vyoma. 
+Whether the acquisition would fall within 
+related party transactions and whether 
+the promoter/ promoter group/ group 
+companies have any interest in the entity 
+being acquired? If yes, nature of interest 
+and details thereof and whether the same 
+is done at “arm’s length”; 
+While Vyoma and LTN Compute are subsidiaries of the 
+Company and hence are related parties, and Vyoma’s 
+investment in LTN Compute has been carried out on arm’s 
+length basis, NVIDIA is not a related party of the Company. 
+Accordingly, the investment by NVIDIA in LTN Compute 
+pursuant to the Agreements does not fall within the scope of 
+related party transactions as defined under the Companies 
+Act, 2013 or the SEBI Listing Regulations. In addition, the 
+Company has no identifiable promoter or promoter group.  
+Size of the entity(ies);  Further to the above allotments, the paid-up capital of LTN 
+Compute is ₹15,57,100.  
+e LARSEN & TOUBRO 
+An ISO 9001:2015 Certified Department 
+[[page 4]]
+ 
+Registered Office: Larsen & Toubro Limited 
+L&T House, Ballard Estate, Narottam Morarjee Marg, Mumbai - 400 001, INDIA 
+Tel: +91 22 6752 5656   www.Larsentoubro.com 
+CIN: L99999MH1946PLC004768 
+Larsen & Toubro Limited 
+Secretarial Department 
+Landmark, 'A' Wing, Gr. Floor, Suren Road 
+Off Andheri-Kurla Road, Chakala  
+Andheri (East), Mumbai - 400 093, INDIA 
+Tel: +91 022 6134 2655 
+Email: IGRC@Larsentoubro.com 
+Rationale and benefit expected. NVIDIA’s investment in LTN Compute along with Vyoma 
+strengthens the LTN Compute platform and will help to roll 
+out GW-scale-ready AI Factory infrastructure in India, to 
+provide hyperscalers, enterprises, neoclouds and frontier labs 
+access to high-performance compute infrastructure. The 
+transaction reinforces the Company’s data center/digital 
+infrastructure business, aligns with India’s tech-first national 
+agenda for building AI compute capacity, and supports India’s 
+rapidly expanding data-center and AI infrastructure sector. 
+ 
+**** 
+ 
+e LARSEN & TOUBRO 
+An ISO 9001:2015 Certified Department 
