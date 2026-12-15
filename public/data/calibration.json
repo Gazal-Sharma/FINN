@@ -6,7 +6,7 @@
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7363,
+  "n": 7362,
   "big_rate": 0.049,
   "median_z": 0.54
  },
@@ -14,13 +14,13 @@
   "ai:press_release": {
    "label": "AI-judged press_release",
    "tier": "ai",
-   "n": 18,
-   "big_rate": 0.056,
-   "lift": 1.12,
-   "median_z": 0.59,
+   "n": 19,
+   "big_rate": 0.053,
+   "lift": 1.06,
+   "median_z": 0.62,
    "median_volx": 0.84,
    "decision": "demote",
-   "why": "moved the stock ≥2× usual 6% of the time vs 5% on an ordinary day"
+   "why": "moved the stock ≥2× usual 5% of the time vs 5% on an ordinary day"
   },
   "investor_meet": {
    "label": "Investor meeting",
@@ -77,17 +77,6 @@
    "decision": "keep",
    "why": ""
   },
-  "press_release": {
-   "label": "Press release",
-   "tier": "know",
-   "n": 214,
-   "big_rate": 0.084,
-   "lift": 1.7,
-   "median_z": 0.62,
-   "median_volx": 0.86,
-   "decision": "keep",
-   "why": ""
-  },
   "ai:earnings_call": {
    "label": "AI-judged earnings_call",
    "tier": "ai",
@@ -98,6 +87,17 @@
    "median_volx": 1.48,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
+  },
+  "press_release": {
+   "label": "Press release",
+   "tier": "know",
+   "n": 214,
+   "big_rate": 0.084,
+   "lift": 1.7,
+   "median_z": 0.62,
+   "median_volx": 0.86,
+   "decision": "keep",
+   "why": ""
   },
   "certificates": {
    "label": "Compliance certificate",

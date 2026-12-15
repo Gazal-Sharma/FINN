@@ -747,5 +747,33 @@
   "why": "Routine corporate point of view publication.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106887397": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Routine award announcement by research firm.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106887901": {
+  "category": "M&A",
+  "tier": "act",
+  "why": "Stake sale in Hyderabad Metro completed.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106887824": {
+  "category": "investor_meetings",
+  "tier": "hidden",
+  "why": "Routine analyst and investor meeting intimation.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106887700": {
+  "category": "press_release",
+  "tier": "know",
+  "why": "Upcoming vehicle price hike in January.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
