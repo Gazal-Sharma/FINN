@@ -775,5 +775,19 @@
   "why": "Upcoming vehicle price hike in January.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106889020": {
+  "category": "investor_meetings",
+  "tier": "know",
+  "why": "Analyst or investor meet scheduled.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106889023": {
+  "category": "fund_raise",
+  "tier": "act",
+  "why": "Conversion of partly paid-up shares.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
