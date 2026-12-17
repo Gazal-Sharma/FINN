@@ -44,6 +44,17 @@
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
   },
+  "newspaper": {
+   "label": "Newspaper ad copy",
+   "tier": "hidden",
+   "n": 165,
+   "big_rate": 0.042,
+   "lift": 0.86,
+   "median_z": 0.58,
+   "median_volx": 0.81,
+   "decision": "keep",
+   "why": ""
+  },
   "transcript": {
    "label": "Concall transcript out (feeds the promise ledger)",
    "tier": "know",
@@ -52,17 +63,6 @@
    "lift": 1.28,
    "median_z": 0.66,
    "median_volx": 0.78,
-   "decision": "keep",
-   "why": ""
-  },
-  "newspaper": {
-   "label": "Newspaper ad copy",
-   "tier": "hidden",
-   "n": 165,
-   "big_rate": 0.042,
-   "lift": 0.86,
-   "median_z": 0.58,
-   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -77,17 +77,6 @@
    "decision": "keep",
    "why": ""
   },
-  "ai:earnings_call": {
-   "label": "AI-judged earnings_call",
-   "tier": "ai",
-   "n": 1,
-   "big_rate": 0.0,
-   "lift": 0.0,
-   "median_z": 1.94,
-   "median_volx": 1.48,
-   "decision": "keep",
-   "why": "only 1 past examples; kept by judgment"
-  },
   "press_release": {
    "label": "Press release",
    "tier": "know",
@@ -98,6 +87,17 @@
    "median_volx": 0.86,
    "decision": "keep",
    "why": ""
+  },
+  "ai:earnings_call": {
+   "label": "AI-judged earnings_call",
+   "tier": "ai",
+   "n": 1,
+   "big_rate": 0.0,
+   "lift": 0.0,
+   "median_z": 1.94,
+   "median_volx": 1.48,
+   "decision": "keep",
+   "why": "only 1 past examples; kept by judgment"
   },
   "certificates": {
    "label": "Compliance certificate",
@@ -161,7 +161,7 @@
    "big_rate": 0.059,
    "lift": 1.19,
    "median_z": 0.65,
-   "median_volx": 0.78,
+   "median_volx": 0.81,
    "decision": "keep",
    "why": ""
   },
@@ -198,17 +198,6 @@
    "decision": "keep",
    "why": "only 6 past examples; kept by judgment"
   },
-  "rta": {
-   "label": "Registrar / share-transfer change",
-   "tier": "hidden",
-   "n": 4,
-   "big_rate": 0.0,
-   "lift": 0.0,
-   "median_z": 0.3,
-   "median_volx": 0.99,
-   "decision": "keep",
-   "why": "only 4 past examples; kept by judgment"
-  },
   "ai:M&A": {
    "label": "AI-judged M&A",
    "tier": "ai",
@@ -219,6 +208,17 @@
    "median_volx": 1.14,
    "decision": "keep",
    "why": "only 6 past examples; kept by judgment"
+  },
+  "rta": {
+   "label": "Registrar / share-transfer change",
+   "tier": "hidden",
+   "n": 4,
+   "big_rate": 0.0,
+   "lift": 0.0,
+   "median_z": 0.3,
+   "median_volx": 0.99,
+   "decision": "keep",
+   "why": "only 4 past examples; kept by judgment"
   },
   "litigation": {
    "label": "Legal / regulatory action",
@@ -260,7 +260,7 @@
    "big_rate": 0.0,
    "lift": 0.0,
    "median_z": 0.41,
-   "median_volx": 0.79,
+   "median_volx": 0.8,
    "decision": "demote",
    "why": "moved the stock ≥2× usual 0% of the time vs 5% on an ordinary day"
   },
@@ -336,8 +336,8 @@
    "n": 4,
    "big_rate": 0.25,
    "lift": 5.05,
-   "median_z": 0.61,
-   "median_volx": 1.04,
+   "median_z": 0.57,
+   "median_volx": 1.09,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
   },

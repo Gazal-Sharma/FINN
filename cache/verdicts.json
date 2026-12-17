@@ -796,5 +796,19 @@
   "why": "Demise of Chairman Emeritus A.M. Naik.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106890275": {
+  "category": "fund_raise",
+  "tier": "know",
+  "why": "Completed issuance of bonds or notes.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106889822": {
+  "category": "unclassified",
+  "tier": "hidden",
+  "why": "Routine regulatory disclosure about subsidiary approval.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
