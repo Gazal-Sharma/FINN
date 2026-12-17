@@ -1,13 +1,13 @@
 {
  "window": [
   "2024-11-07",
-  "2026-12-16"
+  "2026-12-17"
  ],
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7371,
-  "big_rate": 0.05,
+  "n": 7380,
+  "big_rate": 0.049,
   "median_z": 0.54
  },
  "rules": {
@@ -25,11 +25,11 @@
   "investor_meet": {
    "label": "Investor meeting",
    "tier": "hidden",
-   "n": 397,
+   "n": 398,
    "big_rate": 0.073,
-   "lift": 1.48,
+   "lift": 1.47,
    "median_z": 0.56,
-   "median_volx": 0.8,
+   "median_volx": 0.79,
    "decision": "keep",
    "why": ""
   },
@@ -38,22 +38,11 @@
    "tier": "ai",
    "n": 1,
    "big_rate": 1.0,
-   "lift": 20.19,
+   "lift": 20.22,
    "median_z": 2.0,
    "median_volx": 0.77,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
-  },
-  "newspaper": {
-   "label": "Newspaper ad copy",
-   "tier": "hidden",
-   "n": 163,
-   "big_rate": 0.043,
-   "lift": 0.87,
-   "median_z": 0.57,
-   "median_volx": 0.8,
-   "decision": "keep",
-   "why": ""
   },
   "transcript": {
    "label": "Concall transcript out (feeds the promise ledger)",
@@ -63,6 +52,17 @@
    "lift": 1.28,
    "median_z": 0.66,
    "median_volx": 0.78,
+   "decision": "keep",
+   "why": ""
+  },
+  "newspaper": {
+   "label": "Newspaper ad copy",
+   "tier": "hidden",
+   "n": 165,
+   "big_rate": 0.042,
+   "lift": 0.86,
+   "median_z": 0.58,
+   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -77,17 +77,6 @@
    "decision": "keep",
    "why": ""
   },
-  "press_release": {
-   "label": "Press release",
-   "tier": "know",
-   "n": 214,
-   "big_rate": 0.084,
-   "lift": 1.7,
-   "median_z": 0.62,
-   "median_volx": 0.86,
-   "decision": "keep",
-   "why": ""
-  },
   "ai:earnings_call": {
    "label": "AI-judged earnings_call",
    "tier": "ai",
@@ -98,6 +87,17 @@
    "median_volx": 1.48,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
+  },
+  "press_release": {
+   "label": "Press release",
+   "tier": "know",
+   "n": 216,
+   "big_rate": 0.083,
+   "lift": 1.68,
+   "median_z": 0.62,
+   "median_volx": 0.86,
+   "decision": "keep",
+   "why": ""
   },
   "certificates": {
    "label": "Compliance certificate",
@@ -113,9 +113,9 @@
   "esop": {
    "label": "ESOP / RSU allotment",
    "tier": "hidden",
-   "n": 180,
-   "big_rate": 0.078,
-   "lift": 1.57,
+   "n": 181,
+   "big_rate": 0.077,
+   "lift": 1.56,
    "median_z": 0.63,
    "median_volx": 0.95,
    "decision": "keep",
@@ -157,11 +157,11 @@
   "esg": {
    "label": "ESG / sustainability report",
    "tier": "hidden",
-   "n": 33,
-   "big_rate": 0.061,
-   "lift": 1.22,
-   "median_z": 0.66,
-   "median_volx": 0.8,
+   "n": 34,
+   "big_rate": 0.059,
+   "lift": 1.19,
+   "median_z": 0.65,
+   "median_volx": 0.78,
    "decision": "keep",
    "why": ""
   },
@@ -170,7 +170,7 @@
    "tier": "act",
    "n": 74,
    "big_rate": 0.068,
-   "lift": 1.36,
+   "lift": 1.37,
    "median_z": 0.62,
    "median_volx": 0.93,
    "decision": "keep",
@@ -181,7 +181,7 @@
    "tier": "know",
    "n": 31,
    "big_rate": 0.29,
-   "lift": 5.86,
+   "lift": 5.87,
    "median_z": 1.16,
    "median_volx": 1.92,
    "decision": "keep",
@@ -192,7 +192,7 @@
    "tier": "act",
    "n": 6,
    "big_rate": 0.333,
-   "lift": 6.73,
+   "lift": 6.74,
    "median_z": 0.71,
    "median_volx": 1.08,
    "decision": "keep",
@@ -225,7 +225,7 @@
    "tier": "know",
    "n": 18,
    "big_rate": 0.111,
-   "lift": 2.24,
+   "lift": 2.25,
    "median_z": 0.7,
    "median_volx": 0.97,
    "decision": "keep",
@@ -234,9 +234,9 @@
   "trading_window": {
    "label": "Trading window notice",
    "tier": "hidden",
-   "n": 64,
+   "n": 65,
    "big_rate": 0.062,
-   "lift": 1.26,
+   "lift": 1.24,
    "median_z": 0.53,
    "median_volx": 1.0,
    "decision": "keep",
@@ -256,13 +256,13 @@
   "ai:fund_raise": {
    "label": "AI-judged fund_raise",
    "tier": "ai",
-   "n": 11,
+   "n": 12,
    "big_rate": 0.0,
    "lift": 0.0,
    "median_z": 0.41,
-   "median_volx": 0.92,
-   "decision": "keep",
-   "why": "only 11 past examples; kept by judgment"
+   "median_volx": 0.79,
+   "decision": "demote",
+   "why": "moved the stock ≥2× usual 0% of the time vs 5% on an ordinary day"
   },
   "fund_raise_debt": {
    "label": "Debt raise",
@@ -302,7 +302,7 @@
    "tier": "know",
    "n": 18,
    "big_rate": 0.111,
-   "lift": 2.24,
+   "lift": 2.25,
    "median_z": 0.86,
    "median_volx": 1.32,
    "decision": "keep",
@@ -333,20 +333,20 @@
   "ai:management_change": {
    "label": "AI-judged management_change",
    "tier": "ai",
-   "n": 3,
-   "big_rate": 0.333,
-   "lift": 6.73,
-   "median_z": 1.11,
-   "median_volx": 1.31,
+   "n": 4,
+   "big_rate": 0.25,
+   "lift": 5.05,
+   "median_z": 0.61,
+   "median_volx": 1.04,
    "decision": "keep",
-   "why": "only 3 past examples; kept by judgment"
+   "why": "only 4 past examples; kept by judgment"
   },
   "mgmt_top_join": {
    "label": "New top executive",
    "tier": "act",
    "n": 8,
    "big_rate": 0.125,
-   "lift": 2.52,
+   "lift": 2.53,
    "median_z": 0.81,
    "median_volx": 1.07,
    "decision": "keep",
@@ -366,11 +366,11 @@
   "ai:investor_meetings": {
    "label": "AI-judged investor_meetings",
    "tier": "ai",
-   "n": 19,
-   "big_rate": 0.053,
-   "lift": 1.06,
-   "median_z": 0.78,
-   "median_volx": 0.64,
+   "n": 20,
+   "big_rate": 0.05,
+   "lift": 1.01,
+   "median_z": 0.69,
+   "median_volx": 0.63,
    "decision": "demote",
    "why": "moved the stock ≥2× usual 5% of the time vs 5% on an ordinary day"
   },

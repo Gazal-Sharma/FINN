@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-17T01:58:42+05:30",
+ "generated_at": "2026-12-17T15:13:53+05:30",
  "sample": false,
- "last_session": "2026-12-16",
+ "last_session": "2026-12-17",
  "rules_version": "2026-11-15.1",
  "status": {
   "prices": {
    "ok": true,
-   "at": "2026-12-17T01:56:09+05:30",
+   "at": "2026-12-17T15:11:01+05:30",
    "note": "20/20 symbols"
   },
   "filings": {
    "ok": true,
-   "at": "2026-12-17T01:56:32+05:30",
-   "note": "183 filings; sources {'nse': 19}"
+   "at": "2026-12-17T15:11:27+05:30",
+   "note": "188 filings; sources {'nse': 19}"
   },
   "docs": {
    "ok": true,
-   "at": "2026-12-17T01:56:33+05:30",
-   "note": "0/0 PDFs extracted (0 wanted)"
+   "at": "2026-12-17T15:11:29+05:30",
+   "note": "1/1 PDFs extracted (1 wanted)"
   },
   "screener": {
    "ok": true,
@@ -46,7 +46,7 @@
   },
   "users": {
    "ok": true,
-   "at": "2026-12-17T01:56:07+05:30",
+   "at": "2026-12-17T15:10:59+05:30",
    "note": "1 accounts; 1 added stocks: TCS"
   }
  },
@@ -241,12 +241,12 @@
   "DMART"
  ],
  "counts": {
-  "act": 12,
-  "know": 35,
-  "hidden": 127
+  "act": 9,
+  "know": 37,
+  "hidden": 128
  },
  "archive": {
   "from": "2025-12-17",
-  "to": "2026-11-16"
+  "to": "2026-11-17"
  }
 }

@@ -789,5 +789,12 @@
   "why": "Conversion of partly paid-up shares.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106889757": {
+  "category": "management_change",
+  "tier": "act",
+  "why": "Demise of Chairman Emeritus A.M. Naik.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
