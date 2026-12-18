@@ -1,12 +1,12 @@
 {
  "window": [
   "2024-11-07",
-  "2026-12-17"
+  "2026-12-18"
  ],
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7380,
+  "n": 7394,
   "big_rate": 0.049,
   "median_z": 0.54
  },
@@ -38,22 +38,11 @@
    "tier": "ai",
    "n": 1,
    "big_rate": 1.0,
-   "lift": 20.22,
+   "lift": 20.2,
    "median_z": 2.0,
    "median_volx": 0.77,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
-  },
-  "newspaper": {
-   "label": "Newspaper ad copy",
-   "tier": "hidden",
-   "n": 165,
-   "big_rate": 0.042,
-   "lift": 0.86,
-   "median_z": 0.58,
-   "median_volx": 0.81,
-   "decision": "keep",
-   "why": ""
   },
   "transcript": {
    "label": "Concall transcript out (feeds the promise ledger)",
@@ -63,6 +52,17 @@
    "lift": 1.28,
    "median_z": 0.66,
    "median_volx": 0.78,
+   "decision": "keep",
+   "why": ""
+  },
+  "newspaper": {
+   "label": "Newspaper ad copy",
+   "tier": "hidden",
+   "n": 165,
+   "big_rate": 0.042,
+   "lift": 0.86,
+   "median_z": 0.58,
+   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -113,9 +113,9 @@
   "esop": {
    "label": "ESOP / RSU allotment",
    "tier": "hidden",
-   "n": 181,
+   "n": 183,
    "big_rate": 0.077,
-   "lift": 1.56,
+   "lift": 1.55,
    "median_z": 0.63,
    "median_volx": 0.95,
    "decision": "keep",
@@ -179,11 +179,11 @@
   "clarification": {
    "label": "Clarification on news / volume",
    "tier": "know",
-   "n": 31,
-   "big_rate": 0.29,
-   "lift": 5.87,
-   "median_z": 1.16,
-   "median_volx": 1.92,
+   "n": 32,
+   "big_rate": 0.281,
+   "lift": 5.68,
+   "median_z": 1.19,
+   "median_volx": 1.99,
    "decision": "keep",
    "why": ""
   },
@@ -192,7 +192,7 @@
    "tier": "act",
    "n": 6,
    "big_rate": 0.333,
-   "lift": 6.74,
+   "lift": 6.73,
    "median_z": 0.71,
    "median_volx": 1.08,
    "decision": "keep",
@@ -225,7 +225,7 @@
    "tier": "know",
    "n": 18,
    "big_rate": 0.111,
-   "lift": 2.25,
+   "lift": 2.24,
    "median_z": 0.7,
    "median_volx": 0.97,
    "decision": "keep",
@@ -256,11 +256,11 @@
   "ai:fund_raise": {
    "label": "AI-judged fund_raise",
    "tier": "ai",
-   "n": 12,
+   "n": 13,
    "big_rate": 0.0,
    "lift": 0.0,
-   "median_z": 0.41,
-   "median_volx": 0.8,
+   "median_z": 0.42,
+   "median_volx": 0.66,
    "decision": "demote",
    "why": "moved the stock ≥2× usual 0% of the time vs 5% on an ordinary day"
   },
@@ -278,11 +278,11 @@
   "ai:unclassified": {
    "label": "AI-judged unclassified",
    "tier": "ai",
-   "n": 13,
-   "big_rate": 0.154,
-   "lift": 3.11,
-   "median_z": 0.84,
-   "median_volx": 1.11,
+   "n": 14,
+   "big_rate": 0.143,
+   "lift": 2.89,
+   "median_z": 0.87,
+   "median_volx": 1.06,
    "decision": "keep",
    "why": ""
   },
@@ -302,7 +302,7 @@
    "tier": "know",
    "n": 18,
    "big_rate": 0.111,
-   "lift": 2.25,
+   "lift": 2.24,
    "median_z": 0.86,
    "median_volx": 1.32,
    "decision": "keep",
@@ -337,7 +337,7 @@
    "big_rate": 0.25,
    "lift": 5.05,
    "median_z": 0.57,
-   "median_volx": 1.09,
+   "median_volx": 1.08,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
   },
@@ -454,11 +454,11 @@
   "orders_passed": {
    "label": "Regulatory / tax order",
    "tier": "know",
-   "n": 95,
-   "big_rate": 0.084,
-   "lift": 1.7,
+   "n": 96,
+   "big_rate": 0.083,
+   "lift": 1.68,
    "median_z": 0.62,
-   "median_volx": 0.8,
+   "median_volx": 0.81,
    "decision": "keep",
    "why": ""
   },
