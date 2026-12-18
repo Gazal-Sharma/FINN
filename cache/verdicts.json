@@ -810,5 +810,12 @@
   "why": "Routine regulatory disclosure about subsidiary approval.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106891230": {
+  "category": "unclassified",
+  "tier": "hidden",
+  "why": "Routine foreign regulatory filing.",
+  "rule": "ai",
+  "source": "ai"
  }
 }

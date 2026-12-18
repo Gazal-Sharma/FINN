@@ -1,0 +1,924 @@
+
+[[page 1]]
+ December 18, 2026 
+BSE Limited 
+Listing Department 
+Phiroze Jeejeebhoy Towers 
+Dalal Street 
+Mumbai 400 001 
+National Stock Exchange of India Limited 
+Listing Department 
+Exchange Plaza, 5th floor 
+Plot No. C/1, G Block 
+Bandra-Kurla Complex  
+Bandra (East) 
+Mumbai 400 051 
+Dear Sir/Madam, 
+Sub:     Filing of Semi-Annual Report with Director of Kanto Regional Finance Bureau 
+ICICI Bank Limited (the Bank) is required to file Semi-Annual Report (SAR) with Kanto 
+Regional Finance Bureau in Japan in accordance with Financial Instruments and 
+Exchange Law of Japan. Consequently, today, the Bank has filed SAR for the six-month 
+period from April 1, 2026 through September 30, 2026 with Director of Kanto Regional 
+Finance Bureau.  
+The filing is available at https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZL14, 
+and the English translation is attached as Annexure. 
+ Yours sincerely, 
+For ICICI Bank Limited 
+Vivek Ranjan 
+Leadership Team 
+ 
+Encl: as above 
+Copy to - 
+(i) New York Stock Exchange
+(ii) Singapore Stock Exchange
+(iii) Japan Securities Dealers Association
+[[page 2]]
+[Translation] 
+SEMI-ANNUAL REPORT 
+(Report under Article 24-5, paragraph 1 of the Financial Instruments and Exchange Law) 
+For Six-month Period 
+From: April 1, 2026 
+To: September 30, 2026 
+as filed on December 18, 2026 through EDINET System 
+ICICI Bank Limited 
+(E05975) 
+(This translation of the Semi-Annual Report has been prepared 
+solely for reference purposes and shall not have any binding force.)
+Annexure
+[[page 3]]
+ 
+ 
+ 
+ 
+This document is prepared by outputting and printing out data of the Semi-Annual Report 
+filed on December 18, 2026 through EDINET (Electronic Disclosure for Investors’ 
+Network) defined in Article 27-30-2 of the Financial Instruments and Exchange Law, 
+together with the table of contents and the page count. 
+ 
+[[page 4]]
+ 
+[Form No. 10] 
+ 
+Cover Page 
+ 
+Document Name: Semi-Annual Report 
+Complied Article: Item 3 of the table included in Article 24-5, Paragraph 
+1 of the Financial Instruments and Exchange Law 
+Filed with: Director of the Kanto Regional Finance Bureau 
+Date of Filing: December 18, 2026 
+For Six-month Period: From April 1, 2026 through September 30, 2026 
+Corporate Name: ICICI Bank Limited 
+Name and Title of Representative: Nilanjan Sinha 
+General Counsel 
+Location of Registered Office: ICICI Bank Tower, Near Chakli Circle, Old Padra 
+Road, Vadodara 390 007, Gujarat, India 
+Personal Name or Corporate Name Hironori Shibata, Attorney-at-Law 
+of Attorney-in-Fact:  
+Address or Location of  Anderson Mori & Tomotsune 
+Attorney-in-Fact: Otemachi Park Building 
+1-1, Otemachi 1-chome 
+Chiyoda-ku, Tokyo 
+ 
+Telephone Number: 03-6775-1039 
+Name of Person to Contact with: Satomi Umezu, Attorney-at-Law 
+Itaru Hasegawa, Attorney-at-Law 
+Shogo Toyooka, Attorney-at-Law 
+Yukako Fukumoto, Attorney-at-Law 
+Place to Contact with: Anderson Mori & Tomotsune 
+Otemachi Park Building 
+1-1, Otemachi 1-chome 
+Chiyoda-ku, Tokyo 
+Telephone Number: 03-6775-1247 
+Place(s) for Public Inspection: Not applicable 
+[[page 5]]
+Notes: 
+1. In this Semi-Annual Report, all references to “we”, “our” and “us” are, unless the 
+context otherwise requires, to ICICI Bank Limited on a consolidated basis. References 
+to specific data applicable to particular subsidiaries or other consolidated entities are 
+made by reference to the name of that particular entity. References to “ICICI Bank” 
+or “the Bank” are, as the context requires, to ICICI Bank Limited on a consolidated 
+basis. References to “the Group” are to ICICI Bank Limited and its consolidated 
+subsidiaries and other consolidated entities under generally accepted accounting 
+principles in India (“Indian GAAP”). 
+2. In this document, references to “U.S. $” are to United States dollars, references to “Rs.” 
+are to Indian rupees, and references to “¥” or “JPY” are to Japanese yen. For purposes 
+of readability, certain U.S. dollar amounts have been converted into Japanese yen at 
+the mean of the telegraphic transfer spot selling and buying rates vis-à-vis customers 
+as at November 30, 2026 as quoted by MUFG Bank, Ltd. in Tokyo (U.S. $ 1 = 
+¥ 159.52), and certain rupee amounts have been converted into Japanese yen at the 
+reference rate of Rs. 1 = ¥ 1.88 based on the foreign exchange rate as announced by 
+MUFG Bank, Ltd. in Tokyo as at November 30, 2026. 
+3. The fiscal year of the Bank commences on April 1 and ends at March 31 of each year. 
+References to a particular “fiscal” year are to our fiscal year ending at March 31 of 
+that particular year. For example, “fiscal 2027” refers to the year beginning on April 
+1, 2026 and ending at March 31, 2027. 
+4. Where figures in tables have been rounded, the totals may not necessarily agree with 
+the arithmetic sum of the figures. 
+5. While the financial information presented in this Semi-Annual Report is as of 
+September 30, 2026, the document also contains information relating to material 
+contracts, changes in applicable laws, and other material matters that have occurred 
+up to the filing date of this Semi-Annual Report.
+[[page 6]]
+- i - 
+TABLE OF CONTENTS (for reference purpose only) 
+COVER SHEET 
+PART I. CORPORATE INFORMATION ............................................................. 1 
+I. SUMMARY OF LEGAL AND OTHER SYSTEMS IN HOME COUNTRY ....... 1 
+II. OUTLINE OF COMPANY ..................................................................................... 3 
+ 1. Trends in Major Business Indices, etc. ................................................................ 3 
+ 2. Nature of Business ............................................................................................... 9 
+ 3. State of Affiliated Companies .............................................................................. 9 
+III. STATEMENT OF BUSINESS ................................................................................ 14 
+ 1. Management Policy, Business Environment and  
+ Problems to be Coped with, etc.  ........................................................................ 14 
+ 2. Risks in Business, etc. .......................................................................................... 14 
+ 3. Management’s Analysis of Financial Position, Operating Results and  
+ Statement of Cash Flows ..................................................................................... 14 
+ 4. Material Contracts, etc. ........................................................................................ 29 
+ 5. Research and Development Activities ................................................................. 29 
+IV. STATEMENT OF FACILITIES ............................................................................. 30 
+ 1. State of Major Facilities ....................................................................................... 30 
+ 2. Plan for Installation, Retirement, etc. of Facilities .............................................. 30 
+V. STATEMENT OF FILING COMPANY ................................................................ 31 
+ 1. State of Shares, etc. .............................................................................................. 31 
+ (1) Total Number of Shares, etc. .................................................................... 31 
+  (i) Total Number of Shares ....................................................................... 31 
+  (ii) Issued Shares ........................................................................................ 31 
+ (2) State of Exercise of Bonds with Stock Acquisition Rights etc.  
+with Moving Strike Clause ....................................................................... 32 
+ (3) Total Number of Issued Shares and Capital Stock ................................... 32 
+ (4) Major Shareholders ................................................................................... 33 
+[[page 7]]
+- ii - 
+ 2. Statement of Directors and Officers .................................................................... 34 
+ 3. State of Employees .............................................................................................. 44 
+VI. FINANCIAL CONDITION ..................................................................................... 45 
+ 1. Interim Financial Statements ............................................................................... 45 
+ 2. Other Information ................................................................................................ 58 
+ (1) Legal and Regulatory Proceedings ........................................................... 58 
+ (2) Subsequent Events .................................................................................... 60 
+ 3. Major Differences between United States and  
+ Japanese Accounting Principles and Practices .................................................... 61 
+ 4. Major Differences between Indian and  
+ Japanese Accounting Principles and Practices .................................................... 65 
+VII. TRENDS IN FOREIGN EXCHANGE RATES ...................................................... 72 
+VIII. REFERENCE INFORMATION OF FILING COMPANY .................................... 73 
+PART II. INFORMATION ON GUARANTY COMPANY 
+OF FILING COMPANY, ETC. .................................................................74 
+I. INFORMATION ON GUARANTY COMPANY .................................................. 74 
+II. INFORMATION ON COMPANIES OTHER THAN  
+GUARANTY COMPANY ...................................................................................... 74 
+III. INFORMATION ON BUSINESS INDICES, ETC. ............................................... 74 
+ 
+[[page 8]]
+ 
+- 1 - 
+PART I. CORPORATE INFORMATION 
+I. SUMMARY OF LEGAL AND OTHER SYSTEMS IN HOME COUNTRY 
+There has been no material change in legal and other systems in India, since the last 
+Annual Securities Report (“ASR”) filed on September 18, 2026 for fiscal 2026 except the 
+below: 
+2. Foreign Exchange Control System 
+(2) Restriction on Foreign Ownership of Indian Securities 
+The Foreign Exchange Management (Non-debt Instruments) Rules, 2019, as 
+amended (“Rules”) provide for, among other things, the following restrictions on foreign 
+ownership for private sector banks: 
+• An individual person resident outside India including non-resident (NRI) or 
+Overseas Citizen of India (OCI) holding is restricted to less than 10.0% of the total 
+paid-up share capital both on a repatriation and non-repatriation basis and the 
+aggregate limit of investment by all individual person resident outside India cannot 
+exceed 24.0% of the total paid-up capital both on repatriation and non-repatriation 
+basis. However total holding of an individual person resident outside India in a listed 
+Indian company as prescribed under various schedules of Rules, shall be less than 
+above prescribed individual limit of 10%. If the total investment exceeds the 
+aforementioned threshold limit, the individual person resident outside India shall 
+divest the excess holding within five trading days from the date of settlement of the 
+trades resulting in the breach. In the event of failure to do so, the entire investment 
+in the company by such individual person resident outside India shall be considered 
+as FDI and such individual person resident outside India shall not make further 
+portfolio investment in that company. 
+• Aggregate holding by a person along with his relatives, associate enterprises and 
+persons acting in concert with him, whether directly or indirectly, beneficial or 
+otherwise, of shares or voting rights, of 5.0% or more of the paid-up share capital or 
+voting rights (“Major Shareholding”) in a banking company shall require prior 
+approval of the Reserve Bank of India pursuant to Reserve Bank of India 
+(Commercial Banks - Acquisition and Holding of Shares or Voting Rights) 
+Directions, 2025 (Updated as on October 1, 2026). The persons from Financial 
+Action Task Force non-compliant jurisdictions, or whose funds are routed through 
+such jurisdictions, shall not be permitted to acquire Major Shareholding in a banking 
+company. However, existing Major Shareholding by persons from Financial Action 
+Task Force non-compliant jurisdiction shall be continued, provided that there shall 
+not be any further acquisition without prior approval of the Reserve Bank of India, 
+which may also review their fitness at any time and pass orders on their permissible 
+voting rights. If aggregate holding of a person falls below 5.0%, fresh approval of 
+the Reserve Bank of India will be required for raising it again to 5.0% or above. 
+However, the Reserve Bank of India may, at its discretion and on an application 
+through PRAVAAH, grant a one-time approval to qualifying persons, being mutual 
+funds registered with SEBI, pension funds registered with PFRDA and insurance 
+companies registered with IRDAI that do not belong to the promoter group or group 
+of the bank, for subsequent acquisitions of Major Shareholding of up to 10.0% of 
+[[page 9]]
+- 2 - 
+the paid-up share capital or voting rights, computed on an aggregate basis. Such 
+approval may be revoked for non-compliance with its terms or if the qualifying 
+person or any person associated with it is found not fit and proper. 
+[[page 10]]
+- 3 - 
+II. OUTLINE OF COMPANY 
+1. Trends in Major Business Indices, etc. 
+The following data is derived from the audited and unaudited, consolidated financial 
+results prepared in accordance with Indian GAAP. 
+[[page 11]]
+ 
+- 4 - 
+Consolidated financial results 
+(Rs. in crore/JPY in million) 
+Sr. 
+No. Particulars 
+Six months ended Year ended 
+September  
+30, 2026 
+(H1-2027) 
+September  
+30, 2026 
+(H1-2027) 
+September  
+30, 2025 
+(H1-2026) 
+September 30, 
+2024 
+(H1-2025) 
+March 31,  
+2026 
+(FY2026) 
+March 31,  
+2026 
+(FY2026) 
+March 31,  
+2025 
+(FY2025) 
+  (Unaudited)  (Unaudited) (Unaudited) (Audited)  (Audited) 
+1. Interest earned (a)+(b)+(c)+(d) 
+Rs. 
+108,232.76 
+JPY 
+2,034,775.89 
+Rs. 
+97,260.87 
+Rs. 
+90,907.43 
+Rs. 
+195,218.46 
+JPY 
+3,670,107.05 
+Rs. 
+186,331.47 
+ a) Interest/discount on advances/bills 77,587.20 1,458,639.36 68,246.45 64,896.34 137,804.26 2,590,720.09 133,243.71 
+ b) Income on investments 25,610.27 481,473.08 25,261.38 23,595.62 49,688.72 934,147.94 47,302.54 
+ 
+c) Interest on balances with the Reserve 
+Bank of India and other inter-bank funds 
+ 
+2,735.15 51,420.82 
+ 
+2,054.52 1,554.20 4,180.80 78,599.04 3,428.66 
+ d)  Others 2,300.14 43,242.63 1,698.52 861.27 3,544.68 66,639.98 2,356.56 
+2. Other income (e)+(f) 59,617.64 1,120,811.63 53,461.75 49,305.18 116,899.90 2,197,718.12 108,255.47 
+ 
+e) Premium and other operating income 
+from insurance business 38,172.88 717,650.14 33,168.88 30,346.47 77,624.19 1,459,334.77 70,900.83 
+ f) Others 21,444.76 403,161.49 20,292.87 18,958.71 39,275.71 738,383.35 37,354.64 
+3. TOTAL INCOME (1)+(2) 167,850.40 3,155,587.52 150,722.62 140,212.61 312,118.36 5,867,825.17 294,586.94 
+4. Interest expended 48,719.99 915,935.81 45,107.45 43,346.92 89,028.58 1,673,737.30 89,027.65 
+5. Operating expenses (g)+(h)+(i) 72,516.11 1,363,302.87 64,324.47 58,910.07 140,393.62 2,639,400.06 127,799.98 
+ g) Employee cost 13,830.91 260,021.11 12,758.44 12,159.04 25,258.62 474,862.06 23,629.94 
+ 
+h) Claims and benefits paid and other 
+expenses pertaining to insurance business 40,611.50 763,496.20 35,396.69 31,988.27 81,836.36 1,538,523.57 73,806.18 
+ i) Other operating expenses 18,073.70 339,785.56 16,169.34 14,762.76 33,298.64 626,014.43 30,363.86 
+6. 
+ 
+ 
+TOTAL EXPENDITURE EXCLUDING 
+PROVISIONS AND CONTINGENCIES 
+(4)+(5) 
+ 
+121,236.10 2,279,238.68 
+ 
+109,431.92 102,256.99 229,422.20 4,313,137.36 216,827.63 
+7. 
+ 
+OPERATING PROFIT BEFORE 
+PROVISIONS AND CONTINGENCIES 
+(3)-(6) 
+ 
+46,614.30 876,348.84 
+ 
+41,290.70 37,955.62 82,696.16 1,554,687.81 77,759.31 
+8. Provisions (other than tax) and contingencies 2,192.41 41,217.31 2,731.64 2,697.77 5,638.83 106,010.00 4,905.76 
+9. 
+ 
+ 
+PROFIT FROM ORDINARY ACTIVITIES 
+BEFORE EXCEPTIONAL ITEMS AND 
+TAX (7)-(8) 44,421.89 835,131.53 38,559.06 35,257.85 77,057.33 1,448,677.80 72,853.55 
+10. Exceptional items .. .. .. .. .. .. .. 
+11. Add: Share of profit in associates 143.47 2,697.24 124.28 102.06 262.85 4,941.58 150.66 
+[[page 12]]
+- 5 - 
+12. 
+ 
+PROFIT FROM ORDINARY ACTIVITIES 
+BEFORE TAX AND MINORITY 
+INTEREST (9)-(10)+(11) 
+ 
+44,565.36 837,828.77 
+ 
+38,683.34 35,359.91 77,320.18 1,453,619.38 73,004.21 
+13. Tax expense (j)+(k) 10,900.28 204,925.26 9,908.86 8,991.11 19,383.93 364,417.88 18,434.83 
+ j) Current tax 10,602.02 199,317.98 9,481.50 8,309.15 18,709.57 351,739.92 17,497.17 
+ k) Deferred tax 298.26 5,607.29 427.36 681.96 674.36 12,677.97 937.66 
+14. Less: Share of profit/(loss) of minority 
+shareholders 1,891.84 35,566.59 1,859.82 1,725.19 3,728.55 70,096.74 3,540.18 
+15. 
+ 
+NET PROFIT FROM ORDINARY 
+ACTIVITIES AFTER TAX (12)-(13)-(14) 31,773.24 597,336.91 26,914.66 24,643.61 54,207.70 1,019,104.76 51,029.20 
+16. Extraordinary items (net of tax expense) .. .. .. .. .. .. .. 
+17. 
+ 
+NET PROFIT FOR THE PERIOD (15)-
+(16) 31,773.24 597,336.91 26,914.66 24,643.61 54,207.70 1,019,104.76 51,029.20 
+18. 
+ 
+Paid-up equity share capital (face value Rs. 2/- 
+each) 1,435.96 26,996.05 1,428.95 1,409.45 1,432.23 26,925.92 1,424.60 
+19. Reserves excluding revaluation reserves     355,001.08 6,674,020.30 306,631.95 
+20. Earnings per share (EPS)        
+ 
+Basic EPS before and after extraordinary 
+items, net of tax expense (not annualized) (in 
+Rs./JPY) 44.30 83.28 37.73 35.03 75.89 142.67 72.41 
+ 
+Diluted EPS before and after extraordinary 
+items, net of tax expense (not annualized) (in 
+Rs./JPY)  43.78 82.31 37.13 34.36 74.77 140.57 71.14 
+ 
+Notes on consolidated financial results: 
+ 
+1. The above consolidated financial results have been approved by the Board of Directors at its meeting held on October 17, 2026. 
+2. The consolidated financial results have been prepared in accordance with the recognition and measurement principles laid down in Accounting Standards 25 “Interim Financial 
+Reporting” (“AS 25”), prescribed under Section 133 of the Companies Act, 2013, the relevant provisions of the Banking Regulation Act, 1949, the circulars, guidelines and 
+directions issued by the Reserve Bank of India (“the RBI”) from time to time, the Insurance Regulatory and Development Authority of India (“the IRDAI”) applicable for 
+insurance entities and other accounting principles generally accepted in India and, in case of overseas jurisdictions, generally accepted accounting principles as applicable, and are 
+in compliance with the presentation and disclosure requirements of the Regulation 33 and Regulation 52(4) read with Regulation 63 of the Securities and Exchange Board of India 
+(Listing Obligations and Disclosure Requirements) Regulations, 2015 (“SEBI Regulations”) as amended including relevant circulars issued by SEBI from time to time. 
+3. During Q2-2027, the Bank has allotted 5,130,452 equity shares of Rs. 2 each pursuant to exercise of employee stock options/units. 
+4. At September 30, 2026, the Bank has 17 subsidiaries (including two step-down subsidiaries) and two associates.  
+5. During Q2-2027, the Bank has acquired 2.0% additional stake in ICICI Life Insurance Limited (formerly known as ICICI Prudential Life Insurance Company Limited) through 
+stock exchange mechanism. Accordingly, the Bank has recognized a goodwill of Rs. 1,178.39 crore in consolidated financial statements at September 30, 2026. 
+6. In accordance with RBI guidelines, consolidated Pillar 3 disclosure (unaudited), leverage ratio, liquidity coverage ratio, net stable funding ratio is available at 
+https://www.icici.bank.in/regulatory-disclosure. 
+[[page 13]]
+- 6 - 
+7. Previous period/year figures have been re-grouped wherever necessary to conform to current period classification. 
+8. The above consolidated financial results have been reviewed/audited by the joint statutory auditors, BSR & Co. LLP, Chartered Accountants and CNK & Associates LLP, 
+Chartered Accountants who have issued an unmodified conclusion/opinion thereon. 
+9. Rs. 1.00 crore = Rs. 10.0 million. 
+ 
+[[page 14]]
+- 7 - 
+Consolidated segmental results 
+(Rs. in crore/JPY in million) 
+Sr. 
+No. Particulars 
+Six months ended Year ended 
+September  
+30, 2026 
+(H1-2027) 
+September  
+30, 2026 
+(H1-2027) 
+September  
+30, 2025 
+(H1-2026) 
+September 30, 
+2024 
+(H1-2025) 
+March 31, 
+2026 
+(FY2026) 
+March 31,  
+2026 
+(FY2026) 
+March 31, 
+2025 
+(FY2025) 
+  (Unaudited)    (Unaudited)  (Unaudited)  (Audited)    (Audited) 
+1. Segment Revenue 
+a Retail Banking Rs. 85,890.39  JPY 1,614,739.33  Rs. 81,216.91  Rs. 76,129.32  Rs. 162,394.20  JPY 3,053,010.96  Rs. 156,184.68 
+b Wholesale Banking 52,361.64  984,398.83  42,562.71  39,780.98  87,847.28  1,651,528.86  82,436.21 
+c Treasury 76,733.80  1,442,595.44  70,861.46  66,215.43  138,430.36  2,602,490.77  135,042.31 
+d Other Banking 6,848.01  128,742.59  3,761.56  3,572.97  7,516.73  141,314.52  7,508.32 
+e Life Insurance 31,137.64  585,387.63  27,501.08  25,224.11  65,472.05  1,230,874.54  60,224.24 
+f General Insurance 16,139.52  303,422.98  14,180.96  12,722.52  28,890.61  543,143.47  25,651.09 
+g Others 10,333.94  194,278.07  10,106.66  9,620.69  19,970.13  375,438.44  18,832.65 
+ Total segment revenue 279,444.94  5,253,564.87  250,191.34  233,266.02  510,521.36  9,597,801.57  485,879.50 
+ Less: Inter segment revenue 111,594.54  2,097,977.35  99,468.72  93,053.41  198,403.00  3,729,976.40  191,292.56 
+ Income from operations 167,850.40  3,155,587.52  150,722.62  140,212.61  312,118.36  5,867,825.17  294,586.94 
+2. Segmental results (i.e., Profit 
+before tax and minority interest)              
+a Retail Banking 13,955.24  262,358.51  11,053.73  9,795.26  23,244.23  436,991.52  21,621.04 
+b Wholesale Banking 15,389.78  289,327.86  11,146.45  10,109.60  24,488.98  460,392.82  21,564.63 
+c Treasury 8,827.39  165,954.93  10,425.17  10,065.43  17,250.94  324,317.67  18,750.32 
+d Other Banking 928.27  17,451.48  964.70  620.88  1,702.73  32,011.32  1,451.19 
+e Life Insurance 866.99  16,299.41  691.85  546.59  1,807.68  33,984.38  1,336.43 
+f General Insurance 1,783.12  33,522.66  2,070.98  1,693.02  3,658.97  68,788.64  3,321.29 
+g Others 4,233.06  79,581.53  4,342.36  3,847.14  8,378.42  157,514.30  7,423.08 
+ Total segment results 45,983.85  864,496.38  40,695.24  36,677.92  80,531.95  1,514,000.66  75,467.98 
+ Less: Inter segment adjustment 1,561.96  29,364.85  2,136.18  1,420.07  3,474.62  65,322.86  2,614.43 
+ Add: Share of profit in associates 143.47  2,697.24  124.28  102.06  262.85  4,941.58  150.66 
+ Profit before tax and minority 
+interest 44,565.36  837,828.77  38,683.34  35,359.91  77,320.18  1,453,619.38  73,004.21 
+3. Segment assets              
+a Retail Banking 927,950.99  17,445,478.61  829,148.84  778,247.73  878,848.27  16,522,347.48  792,930.19 
+b Wholesale Banking 815,723.77  15,335,606.88  590,307.68  502,717.35  678,574.42  12,757,199.10  548,269.82 
+c Treasury 833,890.78  15,677,146.66  673,893.66  645,790.96  762,478.76  14,334,600.69  722,733.26 
+[[page 15]]
+- 8 - 
+d Other Banking 209,628.57  3,941,017.12  91,312.91  99,697.42  110,716.07  2,081,462.12  102,559.47 
+e Life Insurance 331,954.31  6,240,741.03  324,140.02  326,637.20  318,965.32  5,996,548.02  314,088.54 
+f General Insurance 83,370.94  1,567,373.67  73,584.86  67,534.00  75,515.13  1,419,684.44  68,561.74 
+g Others 103,238.11  1,940,876.47  113,871.25  103,293.30  103,525.82  1,946,285.42  102,968.20 
+h Unallocated 4,007.43  75,339.68  4,418.00  5,373.78  4,262.13  80,128.04  5,533.91 
+ Total 3,309,764.90  62,223,580.12  2,700,677.22  2,529,291.74  2,932,885.92  55,138,255.30  2,657,645.13 
+ Less: Inter segment adjustment 16,811.91  316,063.91  14,191.84  12,780.18  18,387.95  345,693.46  15,403.72 
+ Total segment assets 3,292,952.99  61,907,516.21  2,686,485.38  2,516,511.56  2,914,497.97  54,792,561.84  2,642,241.41 
+4. Segment liabilities              
+a Retail Banking 1,297,634.12  24,395,521.46  1,157,436.92  1,063,337.34  1,220,339.34  22,942,379.59  1,111,966.22 
+b Wholesale Banking 684,626.53  12,870,978.76  514,233.91  494,981.27  644,705.85  12,120,469.98  555,997.39 
+c Treasury 254,064.27  4,776,408.28  159,629.05  164,916.99  177,043.78  3,328,423.06  164,653.06 
+d Other Banking 203,025.93  3,816,887.48  51,132.53  54,914.98  61,532.31  1,156,807.43  53,777.64 
+e Life Insurance 317,978.13  5,977,988.84  311,600.75  315,258.92  306,122.59  5,755,104.69  302,298.83 
+f General Insurance 63,347.52  1,190,933.38  57,298.12  53,159.31  60,039.48  1,128,742.22  54,036.44 
+g Others 83,462.57  1,569,096.32  97,764.34  89,536.30  85,695.78  1,611,080.66  87,909.64 
+h Unallocated 15,101.38  283,905.94  16,028.72  13,100.00  14,346.38  269,711.94  13,100.00 
+ Total 2,919,240.45  54,881,720.46  2,365,124.34  2,249,205.11  2,569,825.51  48,312,719.59  2,343,739.22 
+ Less: Inter segment adjustment 16,811.91  316,063.91  14,191.84  12,780.18  18,387.95  345,693.46  15,403.72 
+ Total segment liabilities 2,902,428.54  54,565,656.55  2,350,932.50  2,236,424.93  2,551,437.56  47,967,026.13  2,328,335.50 
+5. Capital employed 390,524.45  7,341,859.66  335,552.88  280,086.63  363,060.41  6,825,535.71  313,905.91  
+Total (4)+(5) 3,292,952.99  61,907,516.21  2,686,485.38  2,516,511.56  2,914,497.97  54,792,561.84  2,642,241.41 
+ 
+Notes on consolidated segmental results: 
+ 
+1. The disclosure on segmental reporting has been prepared in accordance with the Securities and Exchange Board of India (“SEBI”) circular on format for publishing financial 
+results. 
+2. ‘Retail Banking’ includes exposures of the Bank which satisfy the four criteria of orientation, product, granularity and low value of individual exposures for retail exposures laid 
+down in Basel Committee on Banking Supervision document ‘International Convergence of Capital Measurement and Capital Standards: A Revised Framework’. This segment 
+also includes income from credit cards, debit cards, third party product distribution and the associated costs. 
+3. ‘Wholesale Banking’ includes all advances to trusts, partnership firms, companies and statutory bodies, by the Bank which are not included under Retail Banking. 
+4. ‘Treasury’ primarily includes the entire investment and derivative portfolio of the Bank. 
+5. ‘Other Banking’ includes leasing operations and items not attributable to any particular business segment of the Bank. Further, it includes the Bank’s banking subsidiaries i.e., 
+ICICI Bank UK PLC and ICICI Bank Canada. 
+6. ‘Life Insurance’ represents ICICI Life Insurance Limited (formerly known as ICICI Prudential Life Insurance Company Limited). 
+7. ‘General Insurance’ represents ICICI Lombard General Insurance Company Limited. 
+8. ‘Others’ comprises the consolidated entities of the Bank, not covered in any of the segments above. 
+9. ‘Unallocated’ includes items such as tax paid in advance net of provision, deferred tax and provisions to the extent reckoned at the entity level. 
+[[page 16]]
+ - 9 -  
+2. Nature of Business 
+There has been no material change since the last ASR filed on September 18, 2026 for 
+fiscal 2026. 
+ 
+3. State of Affiliated Companies 
+The following table sets forth certain information relating to our subsidiaries, joint 
+ventures and consolidated entities at September 30, 2026. 
+[[page 17]]
+ - 10 -  
+Subsidiaries, Joint Ventures and Consolidated Entities 
+ 
+Name (Address) 
+Year of 
+formation Activity 
+Equity 
+share 
+capital 
+Total 
+share 
+capital 
+Ownership 
+interest Total income(1)  Net worth(2) Total assets(3) 
+   (in millions, except percentages)   
+ICICI Venture Funds Management Company 
+Limited 
+(ICICI Venture house, Ground Floor, Appasaheb 
+Marathe Marg, Prabhadevi, Mumbai, Maharashtra, 
+India, 400 025) January 1988 
+Private 
+Equity/venture 
+capital fund 
+management Rs. 10 Rs. 10 100.00% Rs. 1,209 Rs. 2,464 Rs. 2,671 
+         
+ICICI Securities Primary Dealership Limited(4)  
+(501B, First International Financial Centre (FIFC) Plot 
+No. C 54 & 55, G Block, Bandra Kurla Complex Bandra 
+(East), Mumbai, Maharashtra, India, 400 098) February 1993 
+ Securities 
+investment, trading 
+and underwriting Rs. 1,563 Rs. 1,563 100.00% 8,866 21,777 267,417 
+         
+ICICI Prudential Asset Management Company 
+Limited(4) 
+(12th Floor, Narain Manzil, 23, Barakhamba Road, New 
+Delhi, India, 110 001) June 1993 
+Asset management 
+company for ICICI 
+Prudential Mutual 
+Fund Rs. 494 Rs. 494 53.00% 34,357 53,403 62,694 
+         
+ICICI Prudential Trust Limited 
+(12th Floor, Narain Manzil, 23, Barakhamba Road, New 
+Delhi, India, 110 001) June 1993 
+Trustee company 
+for ICICI Prudential 
+Mutual Fund Rs. 1 Rs. 1 50.80% 14 27 30 
+         
+ICICI Securities Limited(4) 
+(ICICI Venture House, Appasaheb Marathe Marg, 
+Prabhadevi, Mumbai, Maharashtra, India, 400 025) March 1995 
+Securities brokerage 
+& Merchant 
+Banking Rs. 1,208 Rs. 1,208 100.00% 32,107 65,782 390,906 
+         
+ICICI International Limited 
+(Apex Group, 6th Floor, Two Tribeca, Tribeca Central, 
+Trianon, 72261, Mauritius) January 1996 Asset management U.S. $ 0.9 U.S. $ 0.9 100.00% 60 305 308 
+         
+ICICI Trusteeship Services Limited 
+(ICICI Bank Towers, Bandra-Kurla Complex, Mumbai, 
+Maharashtra, India, 400 051) April 1999 Trusteeship services Rs. 0.5 Rs. 0.5 100.00% 0.3 13 14 
+         
+[[page 18]]
+ - 11 -  
+Name (Address) 
+Year of 
+formation Activity 
+Equity 
+share 
+capital 
+Total 
+share 
+capital 
+Ownership 
+interest Total income(1)  Net worth(2) Total assets(3) 
+   (in millions, except percentages)   
+ICICI Home Finance Company Limited(4) 
+(ICICI Bank Towers, Bandra-Kurla Complex, Mumbai, 
+Maharashtra, India, 400 051) May 1999 Housing finance Rs. 14,306 Rs. 14,306 100.00% 21,655 63,138 375,934 
+         
+ICICI Investment Management Company Limited 
+(ICICI Bank Towers, Bandra-Kurla Complex, Mumbai, 
+Maharashtra, India, 400 051) March 2000 
+Asset management 
+and investment 
+advisory Rs. 450 Rs. 450 100.00% 181 463 548 
+         
+ICICI Securities Holdings Inc.(4)(5) 
+(1120 Avenue of the Americas, 4th Floor New York, NY 
+10036, United States of America) June 2000 Holding company U.S. $ 17 U.S. $ 17 100.00% 1 133 134 
+         
+ICICI Securities Inc.(4)(5) 
+(1120 Avenue of the Americas, 4th Floor New York, NY 
+10036, United States of America) June 2000 Securities brokerage U.S. $ 13 U.S. $ 13 100.00% 145 539 616 
+         
+ICICI Life Insurance Limited 
+(formerly known as ICICI Prudential Life Insurance 
+Company Limited) 
+(ICICI PruLife Towers, 1089, Appasaheb Marathe Marg, 
+Prabhadevi, Mumbai, Maharashtra, India, 400 025) July 2000 Life insurance Rs. 14,512 Rs. 14,512 52.83% 416,889 146,333(6) 3,325,939 
+         
+ICICI Lombard General Insurance Company 
+Limited 
+(ICICI Lombard House, 414, Veer Savarkar Marg, Near 
+Siddhivinayak Temple, Prabhadevi, Mumbai, 
+Maharashtra, India, 400 025) October 2000 General insurance Rs. 4,996 Rs. 4,996 51.15% 200,347 208,915(6) 842,356 
+         
+ICICI Bank UK PLC 
+(One Thomas More Square, London E1W 1YN, United 
+Kingdom) February 2003 Banking 
+U.S. $ 220 
+and GBP 
+0.1 
+U.S. $ 220 
+and GBP 
+0.1 100.00% 8,287 33,590 303,989 
+         
+ICICI Bank Canada 
+(366 Bay Street, Toronto, Ontario, Canada M5H 4B2) September 2003 Banking CAD 250 CAD 250 100.00% 8,157 33,557 340,863 
+         
+[[page 19]]
+ - 12 -  
+Name (Address) 
+Year of 
+formation Activity 
+Equity 
+share 
+capital 
+Total 
+share 
+capital 
+Ownership 
+interest Total income(1)  Net worth(2) Total assets(3) 
+   (in millions, except percentages)   
+ICICI Pension Fund Management Limited 
+(formerly known as ICICI Prudential Pension Funds 
+Management Company Limited) 
+(Unit 1402AA & 1402AB, 14th floor, Tower 1, One 
+International Centre, Senapati Bapat Marg, Prabhadevi, 
+Mumbai - 400 013) April 2009 
+Pension fund 
+management and 
+Points of Presence Rs. 900 Rs. 900 100.00% 383 706 909 
+         
+I-Process Services (India) Limited 
+(Unit No. 602, 6th Floor, “Centre Point”, Andheri Kurla 
+Road J.B. Nagar, Andheri (East) Mumbai, Maharashtra, 
+India, 400 059) April 2005 
+Manpower support 
+services Rs. 0.5 Rs. 0.5 100.00% Rs. 5,037 Rs. 861 Rs. 2,297 
+ 
+ 
+(1) Total income represents gross income from operations and other income of the entity. 
+(2) Net worth represents share capital/unit capital (in case of venture capital funds), share application money and reserves and surplus of the entity. 
+(3) Total assets represent fixed assets, advances, investments and gross current assets (including cash and bank balances) of the entity. 
+(4) Number as per respective entity Ind AS financial statements pursuant to migration to Ind AS by these entities. 
+(5) ICICI Securities Holdings Inc. and ICICI Securities Inc. are a wholly owned subsidiary of ICICI Securities Limited. 
+(6) Includes share capital, share application money-pending allotment, securities premium and fair value reserve. 
+ 
+At September 30, 2026, all of our subsidiaries and joint ventures were incorporated in India, except the following five companies: 
+• ICICI Securities Holdings Inc., incorporated in the United States; 
+• ICICI Securities Inc., incorporated in the United States; 
+• ICICI Bank UK PLC, incorporated in the United Kingdom; 
+• ICICI Bank Canada, incorporated in Canada; and 
+• ICICI International Limited, incorporated in Mauritius. 
+ICICI Securities Holdings Inc. is a wholly owned subsidiary of ICICI Securities Limited and ICICI Securities Inc. is a wholly owned 
+subsidiary of ICICI Securities Holdings Inc. 
+[[page 20]]
+ - 13 -  
+ICICI Securities Holdings Inc. and ICICI Securities Inc. are consolidated in ICICI Securities Limited’s financial statements. 
+ 
+[[page 21]]
+ 
+- 14 - 
+ 
+The following table sets forth certain information on our affiliates at September 30, 
+2026. 
+Name(1) (Address) Year of formation Activity Ownership interest Total income(2) Net worth(3) Total assets(4) 
+   (in millions, except percentages) 
+India Infradebt Limited(5) 
+(The Capital, ‘B’ Wing, #1101-A, 
+Bandra-Kurla Complex, Mumbai, 
+Maharashtra, India, 400 051) October 2012 
+ Infrastructure re-
+finance 42.33% Rs.  15,109 Rs.   44,928 Rs. 349,795 
+Arteria Technologies Private Limited 
+(104, Ground Floor, Prestige Omega, 
+EPIP Zone, Near Vydehi Hospital, 
+White Field, Bangalore, Karnataka, 
+India - 560 066) February 2007  Software company 19.02% Rs.    328 Rs.    1,198 Rs.  1,479 
+ 
+(1) These entities have been accounted for as per the equity method as prescribed by AS 23 on ‘Accounting for Investments in 
+Associates in Consolidated Financial Statements’. 
+(2) Total income represents gross income from operations and other income of the entity. 
+(3) Net worth represents share capital and reserves and surplus of the entity. 
+(4) Total assets represent fixed assets, advances, investments and gross current assets (including cash and bank balances) of the 
+entity. 
+(5) Number as per respective entity Ind AS financial statements. 
+ 
+III. STATEMENT OF BUSINESS 
+1. Management Policy, Business Environment and Problems to be Coped with, 
+etc. 
+There has been no material change since the last ASR filed on September 18, 2026 
+for fiscal 2026. 
+ 
+2. Risks in Business, etc.  
+There has been no material change since the last ASR filed on September 18, 2026 
+for fiscal 2026. 
+ 
+3. Management’s Analysis of Financial Position, Operating Results and 
+Statement of Cash Flows 
+The following discussion is based on our unaudited consolidated financial results 
+for the six months ended September 30, 2026. 
+ 
+Profit after tax increased from Rs. 269.15 billion in the six months ended September 
+30, 2025 to Rs. 317.73 billion in the six months ended September 30, 2026 primarily due 
+to an increase in net interest income and fee income, offset, in part, by an increase in 
+operating expenditure and provisions and contingencies. 
+ 
+[[page 22]]
+- 15 - 
+Net interest income increased by 14.1% from Rs. 521.53 billion in the six months 
+ended September 30, 2025 to Rs. 595.13 billion in the six months ended September 30, 
+2026, reflecting an increase of 15.2% in the average volume of interest-earning assets. 
+ 
+Other income (including share of profit in associates) increased by 11.5% from Rs. 
+535.86 billion in the six months ended September 30, 2025 to Rs. 597.61 billion in the six 
+months ended September 30, 2026, primarily due to an increase in net earned premium and 
+other operating income relating to insurance business, an increase in commission, exchange 
+and brokerage income, offset, in part, by a decrease in income from treasury related 
+activities. Premium and other operating income relating to insurance business increased 
+from Rs. 331.69 billion in the six months ended September 30, 2025 to Rs. 381.73 billion 
+in the six months ended September 30, 2026. Commission, exchange and brokerage income 
+increased from Rs. 141.07 billion in the six months ended September 30, 2025 to Rs. 161.83 
+billion in the six months ended September 30, 2026, primarily due to an increase in 
+transaction banking fees, lending-linked fees, and forex and derivative products fees. 
+Income from treasury-related activities decreased from Rs. 60.06 billion in the six months 
+ended September 30, 2025 to Rs. 49.61 billion in the six months ended September 30, 2026. 
+ 
+Operating expenses increased by 12.7% from Rs. 643.25 billion in the six months 
+ended September 30, 2025 to Rs. 725.16 billion in the six months ended September 30, 
+2026, primarily due to an increase in expenses relating to our insurance business and 
+payments to and provisions for employees. 
+ 
+Provisions and contingencies (excluding provisions for tax) decreased by 19.7% 
+from Rs. 27.32 billion in the six months ended September 30, 2025 to Rs. 21.92 billion in 
+the six months ended September 30, 2026.  
+ 
+Income tax expense increased from Rs. 99.09 billion in the six months ended 
+September 30, 2025 to Rs. 109.00 billion in the six months ended September 30, 2026 
+primarily due to an increase in profit before taxes. 
+ 
+Total assets increased by 22.6% from Rs. 26,864.85 billion at September 30, 2025 
+to Rs. 32,929.53 billion at September 30, 2026. Total advances increased by 29.7% from 
+Rs. 14,921.61 billion at September 30, 2025 to Rs. 19,353.85 billion at September 30, 2026. 
+Total deposits increased by 27.1% from Rs. 16,458.65 billion at September 30, 2025 to Rs. 
+20,915.39 billion at September 30, 2026. Term deposits increased by 37.2% from Rs. 
+9,777.00 billion at September 30, 2025 to Rs. 13,421.29 billion at September 30, 2026. 
+During the period, the Bank mobilized deposits under the Foreign Currency Non-Resident 
+(Bank) (FCNR(B)) scheme pursuant to the swap facility for fresh FCNR(B) deposits 
+notified by the Reserve Bank of India. Gross mobilization under the facility aggregated to 
+U.S. $ 17.88 billion at September 30, 2026. Savings account deposits increased by 5.2% 
+from Rs. 4,559.52 billion at September 30, 2025 to Rs. 4,793.16 billion at September 30, 
+2026 and current account deposits increased by 28.3% from Rs. 2,122.13 billion at 
+September 30, 2025 to Rs. 2,700.93 billion at September 30, 2026. Average current and 
+savings account deposits increased by 11.2% from Rs. 6,107.51 billion at September 30, 
+2025 to Rs. 6,792.63 billion at September 30, 2026. The current and savings account ratio 
+(current and savings account deposits to total deposits) decreased from 38.7% at September 
+30, 2025 to 36.6% at September 30, 2026. 
+ 
+[[page 23]]
+- 16 - 
+Equity share capital and reserves increased by 16.4% from Rs. 3,355.53 billion at 
+September 30, 2025 to Rs. 3,905.24 billion at September 30, 2026 primarily due to 
+accretion to reserves and surplus out of retained profit. 
+ 
+In accordance with Reserve Bank of India guidelines on Basel III, the total capital 
+adequacy ratio on a consolidated basis was 16.62% at September 30, 2026, with Tier 1 
+capital adequacy ratio of 15.97% (including retained earnings for the six months ended 
+September 30, 2026) and Common Equity Tier 1 capital adequacy ratio of 15.97% 
+(including retained earning for the six months ended September 30, 2026) as compared to 
+15.57% at September 30, 2025, with Tier 1 capital adequacy ratio of 14.94% (excluding 
+retained earning for the six months ended September 30, 2025) and Common Equity Tier 
+1 capital adequacy ratio of 14.94% (excluding retained earning for the six months ended 
+September 30, 2025). 
+ 
+Net Interest Income 
+ 
+The following table sets forth, for the periods indicated, the principal components of 
+net interest income. 
+ 
+ Six months ended September 30, 
+Particulars 2025 2026 2026 
+2026/2025  
+% change 
+(in million, except percentages) 
+Interest income Rs.  972,608.7 Rs. 1,082,327.6 JPY  20,347,758.9 11.3% 
+Interest expense 451,074.5 487,199.9 9,159,358.1 8.0% 
+Net interest 
+income Rs.  521,534.2 Rs.  595,127.7 JPY  11,188,400.8 14.1% 
+ 
+Net interest income increased by 14.1% from Rs. 521.53 billion in the six months 
+ended September 30, 2025 to Rs. 595.13 billion in the six months ended September 30, 
+2026, reflecting an increase of 15.2% in the average volume of interest-earning assets. 
+ 
+During the six month ended September 30, 2026, the Bank mobilized deposits under 
+the Foreign Currency Non Resident (Bank) scheme (FCNR(B) scheme) pursuant to the 
+swap facility notified by the Reserve Bank of India in June 2026, raised U.S. $ borrowings 
+at its overseas locations and extended loans to non-resident customers against such deposits 
+at its international branches. 
+ 
+Net Interest Margin 
+ 
+Overall net interest margin decreased by 4 basis points from 4.41% in the six months 
+ended September 30, 2025 to 4.37% in the six months ended September 30, 2026. 
+ 
+During the six months ended September 30, 2026, the Bank mobilized deposits 
+under the Foreign Currency Non-Resident (Bank) scheme (FCNR(B) scheme) pursuant to 
+the swap facility notified by the Reserve Bank of India, converted its FCNR deposits into 
+rupee currency through the swap facility and deployed the same in rupee currency 
+placements/investments. This has resulted in significantly higher rupee interest earning 
+assets and significantly higher foreign currency interest bearing liabilities. Accordingly, the 
+[[page 24]]
+- 17 - 
+net interest margin for rupee currency portfolio increased and foreign currency portfolio 
+decreased. 
+ 
+The net interest margin on the rupee portfolio increased by 14 basis points from 
+4.58% in the six months ended September 30, 2025 to 4.72% in the six months ended 
+September 30, 2026 and the net interest margin on the foreign currency portfolio decreased 
+by 144 basis points from 2.31% in the six months ended September 30, 2025 to 0.87% in 
+the six months ended September 30, 2026. 
+ 
+The yield on average interest-earning assets decreased by 28 basis points from 
+8.23% in the six months ended September 30, 2025 to 7.95% in the six months ended 
+September 30, 2026. The cost of funds decreased by 32 basis points from 4.92% in the six 
+months ended September 30, 2025 to 4.60% in the six months ended September 30, 2026. 
+ 
+The yield on the rupee portfolio decreased by 21 basis points from 8.50% in the six 
+months ended September 30, 2025 to 8.29% in the six months ended September 30, 2026, 
+primarily due to the following: 
+ 
+• The yield on rupee advances decreased by 54 basis points from 9.63% in the six 
+months ended September 30, 2025 to 9.09% in the six months ended September 30, 
+2026 primarily due to repo rate reduction and incremental lending at lower yields of 
+the Bank. 
+ 
+Reserve Bank of India decreased the repo rate by 100 basis points from 6.25% in 
+February 2025 to 5.25% until September 2026 (25 basis points in April 2025, 50 basis 
+points in June 2025 and 25 basis points in December 2025). I-MCLR rates were reduced 
+by 75 basis points from 9.10% in April 2025 to 8.40% until September 2026 (25 basis 
+points in April 2025, 10 basis points in May 2025, 25 basis points in June 2025, 10 basis 
+points in July 2025 and 5 basis points in August 2025). The future movement in the yield 
+on advances will depend on the increase/decrease in the repo rate, I-MCLR and the 
+systemic interest rates. Further, during October 2026, the Reserve Bank of India increased 
+the repo rate by 25 basis points from 5.25% to 5.50% and further by 50 basis points in 
+December 2026 from 5.50% to 6.00%. 
+ 
+• The yield on rupee investments decreased by 7 basis points from 6.96% in the six 
+months ended September 30, 2025 to 6.89% in the six months ended September 30, 
+2026. The yield on interest-earning rupee government securities decreased by 7 basis 
+points from 7.07% in the six months ended September 30, 2025 to 7.00% in the six 
+months ended September 30, 2026. The yield on investments, other than government 
+securities, decreased by 3 basis points from 6.63% in the six months ended September 
+30, 2025 to 6.60% in the six months ended September 30, 2026. 
+ 
+• The yield on rupee other interest-earning assets increased by 52 basis points from 
+2.33% in the six months ended September 30, 2025 to 2.85% in the six months ended 
+September 30, 2026, primarily due to an increase in proportion of standing deposit 
+facility and liquidity adjustment facility lending and decrease in average balances with 
+RBI which does not earn any interest. 
+ 
+• Interest on tax refunds of the Group increased from Rs. 3.69 billion in the six months 
+ended September 30, 2025 to Rs. 5.45 billion in the six months ended September 30, 
+[[page 25]]
+- 18 - 
+2026. The receipt, amount and timing of such income depend on the nature and timing 
+of determinations by tax authorities and hence are neither consistent nor predictable. 
+ 
+The cost of funds for the rupee portfolio decreased by 33 basis points from 5.01% 
+in the six months ended September 30, 2025 to 4.68% in the six months ended September 
+30, 2026, primarily due to the following factors: 
+ 
+• The cost of rupee deposits decreased by 31 basis points from 4.77% in the six months 
+ended September 30, 2025 to 4.46% in the six months ended September 30, 2026 due 
+to a decrease in cost of savings and term deposits. 
+ 
+• The cost of rupee borrowings were at a similar level of 6.75% in the six months ended 
+September 30, 2025 and 6.74% in the six months ended September 30, 2026, primarily 
+due to a decrease in cost of rupee borrowings of the Bank and ICICI Home Finance 
+Company and ICICI Securities Primary Dealership, offset, in part, by increase in cost 
+of rupee borrowing of ICICI Life Insurance Limited and ICICI Securities Limited. 
+ 
+The cost of rupee borrowings of the Bank decreased primarily due to a decrease in 
+cost and proportion of interbank participatory certificate and repo borrowing, incremental 
+refinance borrowings at lower cost, decrease in cost of RBI borrowings under liquidity 
+adjustment facility and redemption of higher cost privately placed bonds. 
+ 
+The cost of rupee borrowings of ICICI Home Finance Company decreased primarily 
+due to maturity of higher cost borrowings and fresh borrowings at lower cost. The cost of 
+rupee borrowings of ICICI Securities Primary Dealership decreased primarily due to a 
+decrease in the repo rates. The borrowings comprised the repo borrowings and inter-bank 
+call/notice money. The cost of rupee borrowings of ICICI Securities increased primarily 
+due to an increase in the rate of short-term borrowings in form of commercial papers. 
+ 
+Net interest margin on the foreign currency portfolio decreased by 144 basis points 
+from 2.31% in the six months ended September 30, 2025 to 0.87% in the six months ended 
+September 30, 2026. 
+ 
+The yield on our foreign currency portfolio decreased by 48 basis points from 4.96% 
+in the six months ended September 30, 2025 to 4.48% in the six months ended September 
+30, 2026, primarily due to the following: 
+ 
+• The yield on average foreign currency interest-earning assets of the Bank, ICICI Bank 
+Canada, ICICI Bank UK PLC decreased in the six months ended September 30, 2026 
+as compared to the six months ended September 30, 2025 primarily due to a decrease 
+in the yield on advances and investments due to a reduction in the benchmark interest 
+rates and increase in proportion of foreign government securities at lower yields and 
+decrease in yield and change in proportion of investments of the Bank. 
+ 
+The cost of funds for the foreign currency portfolio increased by 18 basis points from 
+3.75% in the six months ended September 30, 2025 to 3.93% in the six months ended 
+September 30, 2026, due to the following factors: 
+ 
+• The cost of funds of ICICI Bank Canada, ICICI Bank UK PLC and ICICI Bank 
+increased in the six months ended September 30, 2026 as compared to the six months 
