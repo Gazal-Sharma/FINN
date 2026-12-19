@@ -260,7 +260,7 @@
    "big_rate": 0.0,
    "lift": 0.0,
    "median_z": 0.42,
-   "median_volx": 0.81,
+   "median_volx": 0.66,
    "decision": "demote",
    "why": "moved the stock ≥2× usual 0% of the time vs 5% on an ordinary day"
   },

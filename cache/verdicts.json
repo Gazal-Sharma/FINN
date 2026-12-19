@@ -817,5 +817,12 @@
   "why": "Routine foreign regulatory filing.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106891535": {
+  "category": "M&A",
+  "tier": "hidden",
+  "why": "Dissolution of an insignificant step-down subsidiary.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
