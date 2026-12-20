@@ -824,5 +824,12 @@
   "why": "Dissolution of an insignificant step-down subsidiary.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106892011": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Routine administrative update with no details provided.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
