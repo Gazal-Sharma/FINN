@@ -831,5 +831,19 @@
   "why": "Routine administrative update with no details provided.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106892562": {
+  "category": "management_change",
+  "tier": "know",
+  "why": "New senior executive appointment announced.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106892577": {
+  "category": "press_release",
+  "tier": "hidden",
+  "why": "Routine corporate filing without details.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
