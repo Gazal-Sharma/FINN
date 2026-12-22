@@ -845,5 +845,12 @@
   "why": "Routine corporate filing without details.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106892669": {
+  "category": "press_release",
+  "tier": "know",
+  "why": "Major client win for application managed services.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
