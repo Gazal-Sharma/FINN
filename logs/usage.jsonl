@@ -1162,3 +1162,16 @@
 {"at": "2026-12-22T15:36:11.694565+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-22T15:36:11.697364+05:30", "ticker": "BAJFINANCE", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
 {"at": "2026-12-22T15:36:11.702381+05:30", "ticker": "DIXON", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:41.968220+05:30", "ticker": "batch", "task": "classify", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 354, "out": 58, "cache_hit": false, "list_usd": 5.9e-05}
+{"at": "2026-12-22T23:51:43.317235+05:30", "ticker": "BAJFINANCE", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.317475+05:30", "ticker": "INDIGO", "task": "summarize", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.317617+05:30", "ticker": "INDIGO", "task": "summarize", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.322547+05:30", "ticker": "LT", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.327633+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.327810+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.337726+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.347582+05:30", "ticker": "SUNPHARMA", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.352694+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.8-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.352853+05:30", "ticker": "HDFCBANK", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.360482+05:30", "ticker": "BAJFINANCE", "task": "extract", "model": "gemini-3.5-flash-lite", "family": "flash-lite", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}
+{"at": "2026-12-22T23:51:43.365571+05:30", "ticker": "DIXON", "task": "extract", "model": "gemini-3.6-flash", "family": "flash", "in": 0, "out": 0, "cache_hit": true, "list_usd": 0}

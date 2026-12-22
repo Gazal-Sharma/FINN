@@ -852,5 +852,12 @@
   "why": "Major client win for application managed services.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106894233": {
+  "category": "press_release",
+  "tier": "act",
+  "why": "Supplier fire incident could disrupt operations.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
