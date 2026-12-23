@@ -873,5 +873,12 @@
   "why": "Update regarding show cause notice from tax authority.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106895948": {
+  "category": "M&A",
+  "tier": "act",
+  "why": "Network18 becomes direct subsidiary via promoter transfer.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
