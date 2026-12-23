@@ -859,5 +859,19 @@
   "why": "Supplier fire incident could disrupt operations.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106894777": {
+  "category": "M&A",
+  "tier": "know",
+  "why": "Subsidiary approved internal reorganization.",
+  "rule": "ai",
+  "source": "ai"
+ },
+ "nse:106895173": {
+  "category": "litigation",
+  "tier": "know",
+  "why": "Update regarding show cause notice from tax authority.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
