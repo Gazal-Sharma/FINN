@@ -1,12 +1,12 @@
 {
  "window": [
   "2024-11-07",
-  "2026-12-23"
+  "2026-12-24"
  ],
  "big": 2.0,
  "min_n": 12,
  "baseline": {
-  "n": 7430,
+  "n": 7441,
   "big_rate": 0.049,
   "median_z": 0.54
  },
@@ -38,11 +38,22 @@
    "tier": "ai",
    "n": 1,
    "big_rate": 1.0,
-   "lift": 20.3,
+   "lift": 20.33,
    "median_z": 2.0,
    "median_volx": 0.77,
    "decision": "keep",
    "why": "only 1 past examples; kept by judgment"
+  },
+  "newspaper": {
+   "label": "Newspaper ad copy",
+   "tier": "hidden",
+   "n": 166,
+   "big_rate": 0.042,
+   "lift": 0.86,
+   "median_z": 0.58,
+   "median_volx": 0.8,
+   "decision": "keep",
+   "why": ""
   },
   "transcript": {
    "label": "Concall transcript out (feeds the promise ledger)",
@@ -52,17 +63,6 @@
    "lift": 1.29,
    "median_z": 0.66,
    "median_volx": 0.78,
-   "decision": "keep",
-   "why": ""
-  },
-  "newspaper": {
-   "label": "Newspaper ad copy",
-   "tier": "hidden",
-   "n": 165,
-   "big_rate": 0.042,
-   "lift": 0.86,
-   "median_z": 0.58,
-   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -91,9 +91,9 @@
   "press_release": {
    "label": "Press release",
    "tier": "know",
-   "n": 219,
+   "n": 220,
    "big_rate": 0.082,
-   "lift": 1.67,
+   "lift": 1.66,
    "median_z": 0.62,
    "median_volx": 0.86,
    "decision": "keep",
@@ -113,9 +113,9 @@
   "esop": {
    "label": "ESOP / RSU allotment",
    "tier": "hidden",
-   "n": 184,
-   "big_rate": 0.076,
-   "lift": 1.54,
+   "n": 186,
+   "big_rate": 0.075,
+   "lift": 1.53,
    "median_z": 0.63,
    "median_volx": 0.95,
    "decision": "keep",
@@ -137,7 +137,7 @@
    "tier": "hidden",
    "n": 101,
    "big_rate": 0.04,
-   "lift": 0.8,
+   "lift": 0.81,
    "median_z": 0.59,
    "median_volx": 0.93,
    "decision": "keep",
@@ -157,11 +157,11 @@
   "esg": {
    "label": "ESG / sustainability report",
    "tier": "hidden",
-   "n": 34,
-   "big_rate": 0.059,
-   "lift": 1.19,
-   "median_z": 0.65,
-   "median_volx": 0.81,
+   "n": 35,
+   "big_rate": 0.057,
+   "lift": 1.16,
+   "median_z": 0.64,
+   "median_volx": 0.8,
    "decision": "keep",
    "why": ""
   },
@@ -192,22 +192,11 @@
    "tier": "act",
    "n": 6,
    "big_rate": 0.333,
-   "lift": 6.77,
+   "lift": 6.78,
    "median_z": 0.71,
    "median_volx": 1.08,
    "decision": "keep",
    "why": "only 6 past examples; kept by judgment"
-  },
-  "ai:M&A": {
-   "label": "AI-judged M&A",
-   "tier": "ai",
-   "n": 8,
-   "big_rate": 0.125,
-   "lift": 2.54,
-   "median_z": 1.0,
-   "median_volx": 0.97,
-   "decision": "keep",
-   "why": "only 8 past examples; kept by judgment"
   },
   "rta": {
    "label": "Registrar / share-transfer change",
@@ -219,6 +208,17 @@
    "median_volx": 0.99,
    "decision": "keep",
    "why": "only 4 past examples; kept by judgment"
+  },
+  "ai:M&A": {
+   "label": "AI-judged M&A",
+   "tier": "ai",
+   "n": 9,
+   "big_rate": 0.111,
+   "lift": 2.26,
+   "median_z": 0.65,
+   "median_volx": 0.97,
+   "decision": "keep",
+   "why": "only 9 past examples; kept by judgment"
   },
   "litigation": {
    "label": "Legal / regulatory action",
@@ -234,11 +234,11 @@
   "trading_window": {
    "label": "Trading window notice",
    "tier": "hidden",
-   "n": 68,
-   "big_rate": 0.059,
-   "lift": 1.19,
+   "n": 70,
+   "big_rate": 0.057,
+   "lift": 1.16,
    "median_z": 0.53,
-   "median_volx": 1.0,
+   "median_volx": 0.99,
    "decision": "keep",
    "why": ""
   },
@@ -247,7 +247,7 @@
    "tier": "know",
    "n": 50,
    "big_rate": 0.08,
-   "lift": 1.62,
+   "lift": 1.63,
    "median_z": 0.53,
    "median_volx": 0.96,
    "decision": "keep",
@@ -335,7 +335,7 @@
    "tier": "ai",
    "n": 5,
    "big_rate": 0.2,
-   "lift": 4.06,
+   "lift": 4.07,
    "median_z": 0.23,
    "median_volx": 0.85,
    "decision": "keep",
@@ -379,9 +379,9 @@
    "tier": "ai",
    "n": 5,
    "big_rate": 0.2,
-   "lift": 4.06,
+   "lift": 4.07,
    "median_z": 0.2,
-   "median_volx": 0.7,
+   "median_volx": 0.68,
    "decision": "keep",
    "why": "only 5 past examples; kept by judgment"
   },
@@ -456,7 +456,7 @@
    "tier": "know",
    "n": 97,
    "big_rate": 0.082,
-   "lift": 1.67,
+   "lift": 1.68,
    "median_z": 0.62,
    "median_volx": 0.83,
    "decision": "keep",
