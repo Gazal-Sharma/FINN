@@ -1,22 +1,22 @@
 {
  "prices": {
   "ok": true,
-  "at": "2026-12-29T16:19:45+05:30",
+  "at": "2026-12-30T00:42:43+05:30",
   "note": "20/20 symbols"
  },
  "filings": {
   "ok": true,
-  "at": "2026-12-29T16:20:33+05:30",
-  "note": "171 filings; sources {'nse': 18}; errors: HCLTECH: nse: HTTPSConnectionPool(host='www.nseindia.in', port=443): Read timed out. (read timeout=25); bse: 403 Client Error: Fo"
+  "at": "2026-12-30T00:43:08+05:30",
+  "note": "188 filings; sources {'nse': 19}"
  },
  "docs": {
   "ok": true,
-  "at": "2026-12-29T16:20:34+05:30",
+  "at": "2026-12-30T00:43:08+05:30",
   "note": "0/0 PDFs extracted (0 wanted)"
  },
  "screener": {
   "ok": true,
-  "at": "2026-12-29T16:21:56+05:30",
+  "at": "2026-12-30T00:44:31+05:30",
   "note": "23/23"
  },
  "symbols": {
@@ -26,7 +26,7 @@
  },
  "transcripts": {
   "ok": true,
-  "at": "2026-12-29T16:22:40+05:30",
+  "at": "2026-12-30T00:45:19+05:30",
   "note": "DIXON:4 ASIANPAINT:4 HCLTECH:4 PERSISTENT:4 HDFCBANK:4 ICICIBANK:4 BAJFINANCE:4 CDSL:4 TITAN:4 TRENT:0 ETERNAL:4 LT:4 RELIANCE:4 BHARTIARTL:4 SUNPHARMA:4 MARUTI:1 INDIGO:4 INFY:4 KPITTECH:4 POLYCAB:4 TATAPOWER:4 DMART:4"
  },
  "backfill": {
@@ -41,7 +41,7 @@
  },
  "users": {
   "ok": true,
-  "at": "2026-12-29T16:19:43+05:30",
+  "at": "2026-12-30T00:42:41+05:30",
   "note": "1 accounts; 1 added stocks: TCS"
  }
 }
