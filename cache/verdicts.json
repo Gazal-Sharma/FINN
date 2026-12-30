@@ -880,5 +880,12 @@
   "why": "Network18 becomes direct subsidiary via promoter transfer.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106904164": {
+  "category": "litigation",
+  "tier": "know",
+  "why": "Show cause notice received from CGST authorities.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
