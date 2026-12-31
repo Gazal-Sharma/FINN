@@ -887,5 +887,12 @@
   "why": "Show cause notice received from CGST authorities.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106905821": {
+  "category": "M&A",
+  "tier": "know",
+  "why": "Subsidiary business transfer and stake sale completed.",
+  "rule": "ai",
+  "source": "ai"
  }
 }
