@@ -1,27 +1,27 @@
 {
- "generated_at": "2027-01-01T00:41:33+05:30",
+ "generated_at": "2027-01-01T16:31:51+05:30",
  "sample": false,
- "last_session": "2026-12-31",
+ "last_session": "2027-01-01",
  "rules_version": "2026-11-15.1",
  "status": {
   "prices": {
    "ok": true,
-   "at": "2027-01-01T00:33:55+05:30",
+   "at": "2027-01-01T16:26:42+05:30",
    "note": "20/20 symbols"
   },
   "filings": {
    "ok": true,
-   "at": "2027-01-01T00:34:18+05:30",
-   "note": "182 filings; sources {'nse': 19}"
+   "at": "2027-01-01T16:27:06+05:30",
+   "note": "184 filings; sources {'nse': 19}"
   },
   "docs": {
    "ok": true,
-   "at": "2027-01-01T00:34:21+05:30",
-   "note": "3/3 PDFs extracted (3 wanted)"
+   "at": "2027-01-01T16:27:09+05:30",
+   "note": "1/1 PDFs extracted (1 wanted)"
   },
   "screener": {
    "ok": true,
-   "at": "2027-01-01T00:35:43+05:30",
+   "at": "2027-01-01T16:28:31+05:30",
    "note": "23/23"
   },
   "symbols": {
@@ -31,7 +31,7 @@
   },
   "transcripts": {
    "ok": true,
-   "at": "2027-01-01T00:36:30+05:30",
+   "at": "2027-01-01T16:29:24+05:30",
    "note": "DIXON:4 ASIANPAINT:4 HCLTECH:4 PERSISTENT:4 HDFCBANK:4 ICICIBANK:4 BAJFINANCE:4 CDSL:4 TITAN:4 TRENT:0 ETERNAL:4 LT:4 RELIANCE:4 BHARTIARTL:4 SUNPHARMA:4 MARUTI:1 INDIGO:4 INFY:4 KPITTECH:4 POLYCAB:4 TATAPOWER:4 DMART:4"
   },
   "backfill": {
@@ -46,7 +46,7 @@
   },
   "users": {
    "ok": true,
-   "at": "2027-01-01T00:33:52+05:30",
+   "at": "2027-01-01T16:26:40+05:30",
    "note": "1 accounts; 1 added stocks: TCS"
   }
  },
@@ -242,11 +242,11 @@
  ],
  "counts": {
   "act": 11,
-  "know": 47,
-  "hidden": 102
+  "know": 48,
+  "hidden": 100
  },
  "archive": {
   "from": "2026-01-01",
-  "to": "2026-12-01"
+  "to": "2026-12-02"
  }
 }
