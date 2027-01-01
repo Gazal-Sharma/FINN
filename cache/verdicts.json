@@ -894,5 +894,12 @@
   "why": "Subsidiary business transfer and stake sale completed.",
   "rule": "ai",
   "source": "ai"
+ },
+ "nse:106907010": {
+  "category": "results",
+  "tier": "act",
+  "why": "Monthly production volume update",
+  "rule": "ai",
+  "source": "ai"
  }
 }
